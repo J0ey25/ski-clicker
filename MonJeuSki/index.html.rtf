@@ -1,981 +1,967 @@
-{\rtf1\ansi\ansicpg1252\cocoartf2867
-\cocoatextscaling0\cocoaplatform0{\fonttbl\f0\fnil\fcharset0 Menlo-Regular;}
-{\colortbl;\red255\green255\blue255;\red109\green109\blue109;\red255\green255\blue254;\red251\green0\blue7;
-\red0\green0\blue0;\red42\green42\blue42;\red107\green0\blue1;\red0\green0\blue255;\red144\green1\blue18;
-\red9\green60\blue148;\red19\green118\blue70;\red15\green112\blue1;\red14\green110\blue109;}
-{\*\expandedcolortbl;;\cssrgb\c50196\c50196\c50196;\cssrgb\c100000\c100000\c99608;\cssrgb\c100000\c0\c0;
-\cssrgb\c0\c0\c0;\cssrgb\c21961\c21961\c21961;\cssrgb\c50196\c0\c0;\cssrgb\c0\c0\c100000;\cssrgb\c63922\c8235\c8235;
-\cssrgb\c1569\c31765\c64706;\cssrgb\c3529\c52549\c34510;\cssrgb\c0\c50196\c0;\cssrgb\c0\c50196\c50196;}
-\margl1440\margr1440\vieww11040\viewh17000\viewkind0
-\deftab720
-\pard\pardeftab720\partightenfactor0
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ski Clicker</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Nunito', sans-serif;
+            background: linear-gradient(to bottom, #a1c4fd 0%, #c2e9fb 100%);
+            min-height: 100vh;
+            overflow-x: hidden;
+            user-select: none;
+        }
 
-\f0\fs28 \cf2 \cb3 \expnd0\expndtw0\kerning0
-\outl0\strokewidth0 \strokec2 <!DOCTYPE\cf4 \strokec4  html\cf2 \strokec2 >\cf0 \cb1 \strokec5 \
-\cf6 \cb3 \strokec6 <\cf7 \strokec7 html\cf0 \strokec5  \cf4 \strokec4 lang\cf6 \strokec6 =\cf8 \strokec8 "fr"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cf6 \cb3 \strokec6 <\cf7 \strokec7 head\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3     \cf6 \strokec6 <\cf7 \strokec7 meta\cf0 \strokec5  \cf4 \strokec4 charset\cf6 \strokec6 =\cf8 \strokec8 "UTF-8"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3     \cf6 \strokec6 <\cf7 \strokec7 meta\cf0 \strokec5  \cf4 \strokec4 name\cf6 \strokec6 =\cf8 \strokec8 "viewport"\cf0 \strokec5  \cf4 \strokec4 content\cf6 \strokec6 =\cf8 \strokec8 "width=device-width, initial-scale=1.0"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3     \cf6 \strokec6 <\cf7 \strokec7 title\cf6 \strokec6 >\cf0 \strokec5 Ski Clicker\cf6 \strokec6 </\cf7 \strokec7 title\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3     \cf6 \strokec6 <\cf7 \strokec7 script\cf0 \strokec5  \cf4 \strokec4 src\cf6 \strokec6 =\cf8 \strokec8 "https://cdn.tailwindcss.com"\cf6 \strokec6 ></\cf7 \strokec7 script\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3     \cf6 \strokec6 <\cf7 \strokec7 link\cf0 \strokec5  \cf4 \strokec4 href\cf6 \strokec6 =\cf8 \strokec8 "https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;700&display=swap"\cf0 \strokec5  \cf4 \strokec4 rel\cf6 \strokec6 =\cf8 \strokec8 "stylesheet"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3     \cf6 \strokec6 <\cf7 \strokec7 style\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3         \cf7 \strokec7 body\cf0 \strokec5  \{\cb1 \
-\cb3             \cf4 \strokec4 font-family:\cf0 \strokec5  \cf9 \strokec9 'Nunito'\cf0 \strokec5 , \cf10 \strokec10 sans-serif\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 background:\cf0 \strokec5  \cf10 \strokec10 linear-gradient(to\cf0 \strokec5  \cf10 \strokec10 bottom\cf0 \strokec5 , \cf10 \strokec10 #a1c4fd\cf0 \strokec5  \cf11 \strokec11 0%\cf0 \strokec5 , \cf10 \strokec10 #c2e9fb\cf0 \strokec5  \cf11 \strokec11 100%\cf10 \strokec10 )\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 min-height:\cf0 \strokec5  \cf11 \strokec11 100vh\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 overflow-x:\cf0 \strokec5  \cf10 \strokec10 hidden\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 user-select:\cf0 \strokec5  \cf10 \strokec10 none\cf0 \strokec5 ;\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf7 \strokec7 h1\cf0 \strokec5 , \cf7 \strokec7 h2\cf0 \strokec5 , \cf7 \strokec7 h3\cf0 \strokec5 , \cf7 \strokec7 .font-title\cf0 \strokec5  \{\cb1 \
-\cb3             \cf4 \strokec4 font-family:\cf0 \strokec5  \cf9 \strokec9 'Fredoka One'\cf0 \strokec5 , \cf10 \strokec10 cursive\cf0 \strokec5 ;\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf12 \strokec12 /* Effet de neige en arri\'e8re-plan */\cf0 \cb1 \strokec5 \
-\cb3         \cf7 \strokec7 .snowflake\cf0 \strokec5  \{\cb1 \
-\cb3             \cf4 \strokec4 position:\cf0 \strokec5  \cf10 \strokec10 absolute\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 top:\cf0 \strokec5  \cf11 \strokec11 -10px\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 color:\cf0 \strokec5  \cf10 \strokec10 white\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 font-size:\cf0 \strokec5  \cf11 \strokec11 1.5em\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 opacity:\cf0 \strokec5  \cf11 \strokec11 0.8\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 pointer-events:\cf0 \strokec5  \cf10 \strokec10 none\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 animation:\cf0 \strokec5  \cf10 \strokec10 fall\cf0 \strokec5  \cf10 \strokec10 linear\cf0 \strokec5  \cf10 \strokec10 infinite\cf0 \strokec5 ;\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf8 \strokec8 @keyframes\cf0 \strokec5  \cf10 \strokec10 fall\cf0 \strokec5  \{\cb1 \
-\cb3             \cf11 \strokec11 0%\cf0 \strokec5  \{ \cf4 \strokec4 transform:\cf0 \strokec5  \cf10 \strokec10 translateY(\cf11 \strokec11 0\cf10 \strokec10 )\cf0 \strokec5  \cf10 \strokec10 rotate(\cf11 \strokec11 0deg\cf10 \strokec10 )\cf0 \strokec5 ; \}\cb1 \
-\cb3             \cf11 \strokec11 100%\cf0 \strokec5  \{ \cf4 \strokec4 transform:\cf0 \strokec5  \cf10 \strokec10 translateY(\cf11 \strokec11 100vh\cf10 \strokec10 )\cf0 \strokec5  \cf10 \strokec10 rotate(\cf11 \strokec11 360deg\cf10 \strokec10 )\cf0 \strokec5 ; \}\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf12 \strokec12 /* Animation du ski principal */\cf0 \cb1 \strokec5 \
-\cb3         \cf7 \strokec7 .ski-btn\cf0 \strokec5  \{\cb1 \
-\cb3             \cf4 \strokec4 transition:\cf0 \strokec5  \cf10 \strokec10 transform\cf0 \strokec5  \cf11 \strokec11 0.05s\cf0 \strokec5  \cf10 \strokec10 ease-in-out\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 filter:\cf0 \strokec5  \cf10 \strokec10 drop-shadow(\cf11 \strokec11 0\cf0 \strokec5  \cf11 \strokec11 10px\cf0 \strokec5  \cf11 \strokec11 15px\cf0 \strokec5  \cf10 \strokec10 rgba(\cf11 \strokec11 0\cf0 \strokec5 ,\cf11 \strokec11 0\cf0 \strokec5 ,\cf11 \strokec11 0\cf0 \strokec5 ,\cf11 \strokec11 0.2\cf10 \strokec10 ))\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 cursor:\cf0 \strokec5  \cf10 \strokec10 pointer\cf0 \strokec5 ;\cb1 \
-\cb3         \}\cb1 \
-\cb3         \cf7 \strokec7 .ski-btn:active\cf0 \strokec5  \{\cb1 \
-\cb3             \cf4 \strokec4 transform:\cf0 \strokec5  \cf10 \strokec10 scale(\cf11 \strokec11 0.95\cf10 \strokec10 )\cf0 \strokec5 ;\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf12 \strokec12 /* Animation des textes flottants (+1) */\cf0 \cb1 \strokec5 \
-\cb3         \cf7 \strokec7 .floating-text\cf0 \strokec5  \{\cb1 \
-\cb3             \cf4 \strokec4 position:\cf0 \strokec5  \cf10 \strokec10 absolute\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 color:\cf0 \strokec5  \cf10 \strokec10 #2563eb\cf0 \strokec5 ; \cf12 \strokec12 /* blue-600 */\cf0 \cb1 \strokec5 \
-\cb3             \cf4 \strokec4 font-weight:\cf0 \strokec5  \cf10 \strokec10 bold\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 font-size:\cf0 \strokec5  \cf11 \strokec11 1.5rem\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 pointer-events:\cf0 \strokec5  \cf10 \strokec10 none\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 animation:\cf0 \strokec5  \cf10 \strokec10 floatUp\cf0 \strokec5  \cf11 \strokec11 1s\cf0 \strokec5  \cf10 \strokec10 ease-out\cf0 \strokec5  \cf10 \strokec10 forwards\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 text-shadow:\cf0 \strokec5  \cf11 \strokec11 1px\cf0 \strokec5  \cf11 \strokec11 1px\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5  \cf10 \strokec10 #fff\cf0 \strokec5 , \cf11 \strokec11 -1px\cf0 \strokec5  \cf11 \strokec11 -1px\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5  \cf10 \strokec10 #fff\cf0 \strokec5 , \cf11 \strokec11 1px\cf0 \strokec5  \cf11 \strokec11 -1px\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5  \cf10 \strokec10 #fff\cf0 \strokec5 , \cf11 \strokec11 -1px\cf0 \strokec5  \cf11 \strokec11 1px\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5  \cf10 \strokec10 #fff\cf0 \strokec5 ;\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf8 \strokec8 @keyframes\cf0 \strokec5  \cf10 \strokec10 floatUp\cf0 \strokec5  \{\cb1 \
-\cb3             \cf11 \strokec11 0%\cf0 \strokec5  \{ \cf4 \strokec4 opacity:\cf0 \strokec5  \cf11 \strokec11 1\cf0 \strokec5 ; \cf4 \strokec4 transform:\cf0 \strokec5  \cf10 \strokec10 translateY(\cf11 \strokec11 0\cf10 \strokec10 )\cf0 \strokec5  \cf10 \strokec10 scale(\cf11 \strokec11 1\cf10 \strokec10 )\cf0 \strokec5 ; \}\cb1 \
-\cb3             \cf11 \strokec11 100%\cf0 \strokec5  \{ \cf4 \strokec4 opacity:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ; \cf4 \strokec4 transform:\cf0 \strokec5  \cf10 \strokec10 translateY(\cf11 \strokec11 -50px\cf10 \strokec10 )\cf0 \strokec5  \cf10 \strokec10 scale(\cf11 \strokec11 1.2\cf10 \strokec10 )\cf0 \strokec5 ; \}\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf12 \strokec12 /* Scrollbar personnalis\'e9e pour le magasin */\cf0 \cb1 \strokec5 \
-\cb3         \cf7 \strokec7 ::-webkit-scrollbar\cf0 \strokec5  \{\cb1 \
-\cb3             \cf4 \strokec4 width:\cf0 \strokec5  \cf11 \strokec11 8px\cf0 \strokec5 ;\cb1 \
-\cb3         \}\cb1 \
-\cb3         \cf7 \strokec7 ::-webkit-scrollbar-track\cf0 \strokec5  \{\cb1 \
-\cb3             \cf4 \strokec4 background:\cf0 \strokec5  \cf10 \strokec10 rgba(\cf11 \strokec11 255\cf0 \strokec5 , \cf11 \strokec11 255\cf0 \strokec5 , \cf11 \strokec11 255\cf0 \strokec5 , \cf11 \strokec11 0.5\cf10 \strokec10 )\cf0 \strokec5 ; \cb1 \
-\cb3             \cf4 \strokec4 border-radius:\cf0 \strokec5  \cf11 \strokec11 10px\cf0 \strokec5 ;\cb1 \
-\cb3         \}\cb1 \
-\cb3         \cf7 \strokec7 ::-webkit-scrollbar-thumb\cf0 \strokec5  \{\cb1 \
-\cb3             \cf4 \strokec4 background:\cf0 \strokec5  \cf10 \strokec10 #60a5fa\cf0 \strokec5 ; \cb1 \
-\cb3             \cf4 \strokec4 border-radius:\cf0 \strokec5  \cf11 \strokec11 10px\cf0 \strokec5 ;\cb1 \
-\cb3         \}\cb1 \
-\cb3         \cf7 \strokec7 ::-webkit-scrollbar-thumb:hover\cf0 \strokec5  \{\cb1 \
-\cb3             \cf4 \strokec4 background:\cf0 \strokec5  \cf10 \strokec10 #3b82f6\cf0 \strokec5 ; \cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf7 \strokec7 .shop-item:disabled\cf0 \strokec5  \{\cb1 \
-\cb3             \cf4 \strokec4 opacity:\cf0 \strokec5  \cf11 \strokec11 0.5\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 cursor:\cf0 \strokec5  \cf10 \strokec10 not-allowed\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 filter:\cf0 \strokec5  \cf10 \strokec10 grayscale(\cf11 \strokec11 100%\cf10 \strokec10 )\cf0 \strokec5 ;\cb1 \
-\cb3         \}\cb1 \
-\cb3         \cb1 \
-\cb3         \cf7 \strokec7 #game-container\cf0 \strokec5  \{\cb1 \
-\cb3             \cf4 \strokec4 max-height:\cf0 \strokec5  \cf11 \strokec11 100vh\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 overflow:\cf0 \strokec5  \cf10 \strokec10 hidden\cf0 \strokec5 ;\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf12 \strokec12 /* Nouveaux styles pour les Skis Dor\'e9s et Badges */\cf0 \cb1 \strokec5 \
-\cb3         \cf7 \strokec7 .golden-ski\cf0 \strokec5  \{\cb1 \
-\cb3             \cf4 \strokec4 position:\cf0 \strokec5  \cf10 \strokec10 fixed\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 font-size:\cf0 \strokec5  \cf11 \strokec11 4rem\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 cursor:\cf0 \strokec5  \cf10 \strokec10 pointer\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 z-index:\cf0 \strokec5  \cf11 \strokec11 50\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 filter:\cf0 \strokec5  \cf10 \strokec10 drop-shadow(\cf11 \strokec11 0\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5  \cf11 \strokec11 20px\cf0 \strokec5  \cf10 \strokec10 #fbbf24)\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 animation:\cf0 \strokec5  \cf10 \strokec10 pulseGlow\cf0 \strokec5  \cf11 \strokec11 1.5s\cf0 \strokec5  \cf10 \strokec10 infinite\cf0 \strokec5  \cf10 \strokec10 alternate\cf0 \strokec5 , \cf10 \strokec10 floatUp\cf0 \strokec5  \cf11 \strokec11 3s\cf0 \strokec5  \cf10 \strokec10 ease-in-out\cf0 \strokec5  \cf10 \strokec10 infinite\cf0 \strokec5  \cf10 \strokec10 alternate\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 transition:\cf0 \strokec5  \cf10 \strokec10 transform\cf0 \strokec5  \cf11 \strokec11 0.2s\cf0 \strokec5 ;\cb1 \
-\cb3         \}\cb1 \
-\cb3         \cf7 \strokec7 .golden-ski:hover\cf0 \strokec5  \{ \cf4 \strokec4 transform:\cf0 \strokec5  \cf10 \strokec10 scale(\cf11 \strokec11 1.1\cf10 \strokec10 )\cf0 \strokec5 ; \}\cb1 \
-\cb3         \cb1 \
-\cb3         \cf8 \strokec8 @keyframes\cf0 \strokec5  \cf10 \strokec10 pulseGlow\cf0 \strokec5  \{\cb1 \
-\cb3             \cf11 \strokec11 0%\cf0 \strokec5  \{ \cf4 \strokec4 filter:\cf0 \strokec5  \cf10 \strokec10 drop-shadow(\cf11 \strokec11 0\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5  \cf11 \strokec11 10px\cf0 \strokec5  \cf10 \strokec10 #fbbf24)\cf0 \strokec5 ; \cf4 \strokec4 transform:\cf0 \strokec5  \cf10 \strokec10 scale(\cf11 \strokec11 1\cf10 \strokec10 )\cf0 \strokec5 ; \}\cb1 \
-\cb3             \cf11 \strokec11 100%\cf0 \strokec5  \{ \cf4 \strokec4 filter:\cf0 \strokec5  \cf10 \strokec10 drop-shadow(\cf11 \strokec11 0\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5  \cf11 \strokec11 30px\cf0 \strokec5  \cf10 \strokec10 #f59e0b)\cf0 \strokec5 ; \cf4 \strokec4 transform:\cf0 \strokec5  \cf10 \strokec10 scale(\cf11 \strokec11 1.05\cf10 \strokec10 )\cf0 \strokec5 ; \}\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf7 \strokec7 .badge\cf0 \strokec5  \{\cb1 \
-\cb3             \cf4 \strokec4 position:\cf0 \strokec5  \cf10 \strokec10 relative\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 display:\cf0 \strokec5  \cf10 \strokec10 inline-flex\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 align-items:\cf0 \strokec5  \cf10 \strokec10 center\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 justify-content:\cf0 \strokec5  \cf10 \strokec10 center\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 width:\cf0 \strokec5  \cf11 \strokec11 3rem\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 height:\cf0 \strokec5  \cf11 \strokec11 3rem\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 background:\cf0 \strokec5  \cf10 \strokec10 #e2e8f0\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 border-radius:\cf0 \strokec5  \cf11 \strokec11 9999px\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 font-size:\cf0 \strokec5  \cf11 \strokec11 1.5rem\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 cursor:\cf0 \strokec5  \cf10 \strokec10 help\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 filter:\cf0 \strokec5  \cf10 \strokec10 grayscale(\cf11 \strokec11 100%\cf10 \strokec10 )\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 opacity:\cf0 \strokec5  \cf11 \strokec11 0.5\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 transition:\cf0 \strokec5  \cf10 \strokec10 all\cf0 \strokec5  \cf11 \strokec11 0.3s\cf0 \strokec5 ;\cb1 \
-\cb3         \}\cb1 \
-\cb3         \cf7 \strokec7 .badge.unlocked\cf0 \strokec5  \{\cb1 \
-\cb3             \cf4 \strokec4 background:\cf0 \strokec5  \cf10 \strokec10 linear-gradient(\cf11 \strokec11 135deg\cf0 \strokec5 , \cf10 \strokec10 #fef08a\cf0 \strokec5  \cf11 \strokec11 0%\cf0 \strokec5 , \cf10 \strokec10 #eab308\cf0 \strokec5  \cf11 \strokec11 100%\cf10 \strokec10 )\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 filter:\cf0 \strokec5  \cf10 \strokec10 grayscale(\cf11 \strokec11 0%\cf10 \strokec10 )\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 opacity:\cf0 \strokec5  \cf11 \strokec11 1\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 box-shadow:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5  \cf11 \strokec11 4px\cf0 \strokec5  \cf11 \strokec11 6px\cf0 \strokec5  \cf11 \strokec11 -1px\cf0 \strokec5  \cf10 \strokec10 rgba(\cf11 \strokec11 0\cf0 \strokec5 , \cf11 \strokec11 0\cf0 \strokec5 , \cf11 \strokec11 0\cf0 \strokec5 , \cf11 \strokec11 0.1\cf10 \strokec10 )\cf0 \strokec5 , \cf11 \strokec11 0\cf0 \strokec5  \cf11 \strokec11 2px\cf0 \strokec5  \cf11 \strokec11 4px\cf0 \strokec5  \cf11 \strokec11 -1px\cf0 \strokec5  \cf10 \strokec10 rgba(\cf11 \strokec11 0\cf0 \strokec5 , \cf11 \strokec11 0\cf0 \strokec5 , \cf11 \strokec11 0\cf0 \strokec5 , \cf11 \strokec11 0.06\cf10 \strokec10 )\cf0 \strokec5 ;\cb1 \
-\cb3         \}\cb1 \
-\cb3         \cf7 \strokec7 .badge\cf0 \strokec5  \cf7 \strokec7 .tooltip\cf0 \strokec5  \{\cb1 \
-\cb3             \cf4 \strokec4 visibility:\cf0 \strokec5  \cf10 \strokec10 hidden\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 position:\cf0 \strokec5  \cf10 \strokec10 absolute\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 bottom:\cf0 \strokec5  \cf11 \strokec11 120%\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 left:\cf0 \strokec5  \cf11 \strokec11 50%\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 transform:\cf0 \strokec5  \cf10 \strokec10 translateX(\cf11 \strokec11 -50%\cf10 \strokec10 )\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 background:\cf0 \strokec5  \cf10 \strokec10 #1e293b\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 color:\cf0 \strokec5  \cf10 \strokec10 white\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 padding:\cf0 \strokec5  \cf11 \strokec11 0.5rem\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 border-radius:\cf0 \strokec5  \cf11 \strokec11 0.5rem\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 font-size:\cf0 \strokec5  \cf11 \strokec11 0.75rem\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 white-space:\cf0 \strokec5  \cf10 \strokec10 nowrap\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 opacity:\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 transition:\cf0 \strokec5  \cf10 \strokec10 opacity\cf0 \strokec5  \cf11 \strokec11 0.2s\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 z-index:\cf0 \strokec5  \cf11 \strokec11 20\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 pointer-events:\cf0 \strokec5  \cf10 \strokec10 none\cf0 \strokec5 ;\cb1 \
-\cb3         \}\cb1 \
-\cb3         \cf7 \strokec7 .badge:hover\cf0 \strokec5  \cf7 \strokec7 .tooltip\cf0 \strokec5  \{\cb1 \
-\cb3             \cf4 \strokec4 visibility:\cf0 \strokec5  \cf10 \strokec10 visible\cf0 \strokec5 ;\cb1 \
-\cb3             \cf4 \strokec4 opacity:\cf0 \strokec5  \cf11 \strokec11 1\cf0 \strokec5 ;\cb1 \
-\cb3         \}\cb1 \
-\cb3     \cf6 \strokec6 </\cf7 \strokec7 style\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cf6 \cb3 \strokec6 </\cf7 \strokec7 head\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cf6 \cb3 \strokec6 <\cf7 \strokec7 body\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-slate-800"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\
-\cb3     \cf12 \strokec12 <!-- Neige g\'e9n\'e9r\'e9e en JS -->\cf0 \cb1 \strokec5 \
-\cb3     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "snow-container"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "fixed inset-0 pointer-events-none z-0"\cf6 \strokec6 ></\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\
-\cb3     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "game-container"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "relative z-10 flex flex-col md:flex-row h-screen"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3         \cb1 \
-\cb3         \cf12 \strokec12 <!-- Zone de clic (Gauche) -->\cf0 \cb1 \strokec5 \
-\cb3         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full md:w-1/2 lg:w-3/5 p-8 flex flex-col items-center justify-center border-b-4 md:border-b-0 md:border-r-4 border-white/40 bg-white/20 backdrop-blur-sm shadow-xl"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3             \cb1 \
-\cb3             \cf6 \strokec6 <\cf7 \strokec7 h1\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-5xl md:text-6xl text-blue-800 mb-2 font-title drop-shadow-md text-center"\cf6 \strokec6 >\cf0 \strokec5 Ski Clicker\cf6 \strokec6 </\cf7 \strokec7 h1\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3             \cb1 \
-\cb3             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "bg-white/60 rounded-3xl p-6 mb-8 w-full max-w-md text-center shadow-lg border-2 border-white"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                 \cf6 \strokec6 <\cf7 \strokec7 p\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xl text-slate-600 font-bold mb-1"\cf6 \strokec6 >\cf0 \strokec5 Vos Skis\cf6 \strokec6 </\cf7 \strokec7 p\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "score-display"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-5xl font-title text-blue-600 mb-2"\cf6 \strokec6 >\cf0 \strokec5 0\cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-md text-slate-500 font-bold bg-blue-100/50 inline-block px-4 py-1 rounded-full border border-blue-200"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                     \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "pps-display"\cf6 \strokec6 >\cf0 \strokec5 0\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  skis par seconde\cb1 \
-\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                 \cb1 \
-\cb3                 \cf12 \strokec12 <!-- Affichage des Buffs Actifs -->\cf0 \cb1 \strokec5 \
-\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "buff-display"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "hidden mt-4 text-sm font-bold bg-yellow-100/90 text-yellow-800 px-4 py-2 rounded-xl border-2 border-yellow-400 shadow-md animate-pulse"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                     \uc0\u10024  Bonus Actif: \cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "buff-name"\cf6 \strokec6 >\cf0 \strokec5 Folie\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  (\cf6 \strokec6 <\cf7 \strokec7 span\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "buff-timer"\cf6 \strokec6 >\cf0 \strokec5 0\cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 s) \uc0\u10024 \cb1 \
-\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3             \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\
-\cb3             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "relative flex-grow flex items-center justify-center w-full"\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "click-zone"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                 \cf12 \strokec12 <!-- Le gros Ski ! -->\cf0 \cb1 \strokec5 \
-\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "main-ski"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "ski-btn text-[120px] md:text-[180px] lg:text-[200px] leading-none select-none"\cf0 \strokec5  \cf4 \strokec4 draggable\cf6 \strokec6 =\cf8 \strokec8 "false"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                     \uc0\u55356 \u57279 \cb1 \
-\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3             \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3             \cb1 \
-\cb3         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\
-\cb3         \cf12 \strokec12 <!-- Magasin (Droite) -->\cf0 \cb1 \strokec5 \
-\cb3         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "w-full md:w-1/2 lg:w-2/5 p-4 md:p-6 bg-white/80 backdrop-blur-md overflow-y-auto h-full shadow-2xl flex flex-col"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3             \cf6 \strokec6 <\cf7 \strokec7 h2\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-3xl font-title text-blue-800 mb-6 text-center border-b-2 border-blue-200 pb-2"\cf6 \strokec6 >\cf0 \strokec5 Boutique & Am\'e9liorations\cf6 \strokec6 </\cf7 \strokec7 h2\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3             \cb1 \
-\cb3             \cf12 \strokec12 <!-- Am\'e9liorations de clics -->\cf0 \cb1 \strokec5 \
-\cb3             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "mb-6"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                 \cf6 \strokec6 <\cf7 \strokec7 h3\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xl font-title text-slate-700 mb-3 flex items-center gap-2"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                     \cf6 \strokec6 <\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 \uc0\u10024 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  Am\'e9liorations\cb1 \
-\cb3                 \cf6 \strokec6 </\cf7 \strokec7 h3\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "upgrades-container"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "flex flex-wrap gap-2 min-h-[60px] p-3 bg-slate-50/50 rounded-xl border border-slate-200"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                     \cf12 \strokec12 <!-- G\'e9n\'e9r\'e9 par JS -->\cf0 \cb1 \strokec5 \
-\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3             \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\
-\cb3             \cf12 \strokec12 <!-- B\'e2timents / Autoclickers -->\cf0 \cb1 \strokec5 \
-\cb3             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "flex-grow"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                 \cf6 \strokec6 <\cf7 \strokec7 h3\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xl font-title text-slate-700 mb-3 flex items-center gap-2"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                     \cf6 \strokec6 <\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 \uc0\u9881 \u65039 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  \'c9quipements (Auto-skis)\cb1 \
-\cb3                 \cf6 \strokec6 </\cf7 \strokec7 h3\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                 \cb1 \
-\cb3                 \cf12 \strokec12 <!-- NOUVEAU : Panneau de contr\'f4le Achat/Vente -->\cf0 \cb1 \strokec5 \
-\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "flex flex-col gap-2 mb-4 bg-slate-100/80 p-2 rounded-xl border border-slate-200 text-sm font-bold shadow-inner"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "flex justify-between items-center"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "flex gap-1 bg-white p-1 rounded-lg shadow-sm border border-slate-200"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                             \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "mode-buy"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "px-3 py-1 rounded-md bg-blue-500 text-white shadow transition-colors"\cf0 \strokec5  \cf4 \strokec4 onclick\cf6 \strokec6 =\cf8 \strokec8 "setMode(true)"\cf6 \strokec6 >\cf0 \strokec5 Acheter\cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                             \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "mode-sell"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "px-3 py-1 rounded-md text-slate-500 hover:bg-slate-100 transition-colors"\cf0 \strokec5  \cf4 \strokec4 onclick\cf6 \strokec6 =\cf8 \strokec8 "setMode(false)"\cf6 \strokec6 >\cf0 \strokec5 Vendre\cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                         \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "flex gap-1 bg-white p-1 rounded-lg shadow-sm border border-slate-200"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                             \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "mult-1"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "mult-btn px-2 py-1 rounded-md bg-blue-500 text-white shadow transition-colors"\cf0 \strokec5  \cf4 \strokec4 onclick\cf6 \strokec6 =\cf8 \strokec8 "setMultiplier(1)"\cf6 \strokec6 >\cf0 \strokec5 x1\cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                             \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "mult-10"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "mult-btn px-2 py-1 rounded-md text-slate-500 hover:bg-slate-100 transition-colors"\cf0 \strokec5  \cf4 \strokec4 onclick\cf6 \strokec6 =\cf8 \strokec8 "setMultiplier(10)"\cf6 \strokec6 >\cf0 \strokec5 x10\cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                             \cf6 \strokec6 <\cf7 \strokec7 button\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "mult-100"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "mult-btn px-2 py-1 rounded-md text-slate-500 hover:bg-slate-100 transition-colors"\cf0 \strokec5  \cf4 \strokec4 onclick\cf6 \strokec6 =\cf8 \strokec8 "setMultiplier(100)"\cf6 \strokec6 >\cf0 \strokec5 x100\cf6 \strokec6 </\cf7 \strokec7 button\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\
-\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "shop-container"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "space-y-3 pb-8"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                     \cf12 \strokec12 <!-- G\'e9n\'e9r\'e9 par JS -->\cf0 \cb1 \strokec5 \
-\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3             \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3             \cb1 \
-\cb3             \cf12 \strokec12 <!-- Section des Badges -->\cf0 \cb1 \strokec5 \
-\cb3             \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "mt-2 pt-6 border-t-2 border-blue-200 pb-8"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                 \cf6 \strokec6 <\cf7 \strokec7 h3\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "text-xl font-title text-slate-700 mb-4 flex items-center gap-2"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                     \cf6 \strokec6 <\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5 \uc0\u55356 \u57286 \cf6 \strokec6 </\cf7 \strokec7 span\cf6 \strokec6 >\cf0 \strokec5  Badges\cb1 \
-\cb3                 \cf6 \strokec6 </\cf7 \strokec7 h3\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                 \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "badges-container"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "flex flex-wrap gap-3"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3                     \cf12 \strokec12 <!-- G\'e9n\'e9r\'e9 par JS -->\cf0 \cb1 \strokec5 \
-\cb3                 \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3             \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3         \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\
-\cb3     \cf12 \strokec12 <!-- Notification de sauvegarde -->\cf0 \cb1 \strokec5 \
-\cb3     \cf6 \strokec6 <\cf7 \strokec7 div\cf0 \strokec5  \cf4 \strokec4 id\cf6 \strokec6 =\cf8 \strokec8 "save-notification"\cf0 \strokec5  \cf4 \strokec4 class\cf6 \strokec6 =\cf8 \strokec8 "fixed bottom-4 left-1/2 transform -translate-x-1/2 bg-blue-800 text-white px-6 py-2 rounded-full shadow-xl opacity-0 transition-opacity duration-300 font-bold z-50 pointer-events-none"\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3         Jeu sauvegard\'e9 !\cb1 \
-\cb3     \cf6 \strokec6 </\cf7 \strokec7 div\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\
-\cb3     \cf6 \strokec6 <\cf7 \strokec7 script\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cb3         \cf12 \strokec12 /* --- CONFIGURATION DU JEU --- */\cf0 \cb1 \strokec5 \
-\cb3         \cf8 \strokec8 const\cf0 \strokec5  gameState = \{\cb1 \
-\cb3             skis: \cf11 \strokec11 0\cf0 \strokec5 ,\cb1 \
-\cb3             totalSkis: \cf11 \strokec11 0\cf0 \strokec5 ,\cb1 \
-\cb3             skisPerSecond: \cf11 \strokec11 0\cf0 \strokec5 ,\cb1 \
-\cb3             clickPower: \cf11 \strokec11 1\cf0 \strokec5 ,\cb1 \
-\cb3             lastSave: \cf13 \strokec13 Date\cf0 \strokec5 .now(),\cb1 \
-\cb3             activeBuff: \cf8 \strokec8 null\cf0 \strokec5 ,\cb1 \
-\cb3             buffTimeLeft: \cf11 \strokec11 0\cf0 \strokec5 ,\cb1 \
-\cb3             buffClickMultiplier: \cf11 \strokec11 1\cf0 \strokec5 ,\cb1 \
-\cb3             buffPPSMultiplier: \cf11 \strokec11 1\cf0 \cb1 \strokec5 \
-\cb3         \};\cb1 \
-\
-\cb3         \cf8 \strokec8 const\cf0 \strokec5  badges = [\cb1 \
-\cb3             \{ id: \cf9 \strokec9 'bdg1'\cf0 \strokec5 , name: \cf9 \strokec9 "Premi\'e8re Neige"\cf0 \strokec5 , reqTotal: \cf11 \strokec11 100\cf0 \strokec5 , icon: \cf9 \strokec9 "\uc0\u10052 \u65039 "\cf0 \strokec5 , desc: \cf9 \strokec9 "Obtenir 100 skis au total."\cf0 \strokec5 , earned: \cf8 \strokec8 false\cf0 \strokec5  \},\cb1 \
-\cb3             \{ id: \cf9 \strokec9 'bdg2'\cf0 \strokec5 , name: \cf9 \strokec9 "Skieur Pro"\cf0 \strokec5 , reqTotal: \cf11 \strokec11 10000\cf0 \strokec5 , icon: \cf9 \strokec9 "\uc0\u9975 \u65039 "\cf0 \strokec5 , desc: \cf9 \strokec9 "Obtenir 10,000 skis au total."\cf0 \strokec5 , earned: \cf8 \strokec8 false\cf0 \strokec5  \},\cb1 \
-\cb3             \{ id: \cf9 \strokec9 'bdg3'\cf0 \strokec5 , name: \cf9 \strokec9 "Avalanche"\cf0 \strokec5 , reqTotal: \cf11 \strokec11 1000000\cf0 \strokec5 , icon: \cf9 \strokec9 "\uc0\u55356 \u57300 \u65039 "\cf0 \strokec5 , desc: \cf9 \strokec9 "Obtenir 1 Million de skis."\cf0 \strokec5 , earned: \cf8 \strokec8 false\cf0 \strokec5  \},\cb1 \
-\cb3             \{ id: \cf9 \strokec9 'bdg4'\cf0 \strokec5 , name: \cf9 \strokec9 "Clic Fr\'e9n\'e9tique"\cf0 \strokec5 , reqClicks: \cf11 \strokec11 500\cf0 \strokec5 , icon: \cf9 \strokec9 "\uc0\u55357 \u56753 \u65039 "\cf0 \strokec5 , desc: \cf9 \strokec9 "Cliquer 500 fois sur le ski."\cf0 \strokec5 , earned: \cf8 \strokec8 false\cf0 \strokec5 , progress: \cf11 \strokec11 0\cf0 \strokec5  \},\cb1 \
-\cb3             \{ id: \cf9 \strokec9 'bdg5'\cf0 \strokec5 , name: \cf9 \strokec9 "Chasseur d'Or"\cf0 \strokec5 , reqGolden: \cf11 \strokec11 1\cf0 \strokec5 , icon: \cf9 \strokec9 "\uc0\u55356 \u57119 "\cf0 \strokec5 , desc: \cf9 \strokec9 "Cliquer sur un Ski Dor\'e9."\cf0 \strokec5 , earned: \cf8 \strokec8 false\cf0 \strokec5 , progress: \cf11 \strokec11 0\cf0 \strokec5  \}\cb1 \
-\cb3         ];\cb1 \
-\
-\cb3         \cf12 \strokec12 // Le premier ski dor\'e9 appara\'eet al\'e9atoirement entre 2 et 5 minutes au d\'e9but pour l'engouement, puis entre 5 et 10 min.\cf0 \cb1 \strokec5 \
-\cb3         \cf8 \strokec8 let\cf0 \strokec5  goldenSkiTimer = \cf13 \strokec13 Math\cf0 \strokec5 .random() * \cf11 \strokec11 180\cf0 \strokec5  + \cf11 \strokec11 120\cf0 \strokec5 ; \cb1 \
-\cb3         \cf8 \strokec8 let\cf0 \strokec5  goldenSkiActive = \cf8 \strokec8 false\cf0 \strokec5 ;\cb1 \
-\cb3         \cb1 \
-\cb3         \cf12 \strokec12 // Variables pour le mode d'achat/vente\cf0 \cb1 \strokec5 \
-\cb3         \cf8 \strokec8 let\cf0 \strokec5  isBuyMode = \cf8 \strokec8 true\cf0 \strokec5 ; \cb1 \
-\cb3         \cf8 \strokec8 let\cf0 \strokec5  buyMultiplier = \cf11 \strokec11 1\cf0 \strokec5 ;\cb1 \
-\
-\cb3         \cf8 \strokec8 const\cf0 \strokec5  buildings = [\cb1 \
-\cb3             \{ id: \cf9 \strokec9 'b1'\cf0 \strokec5 , name: \cf9 \strokec9 "Novice"\cf0 \strokec5 , icon: \cf9 \strokec9 "\uc0\u9924 "\cf0 \strokec5 , baseCost: \cf11 \strokec11 15\cf0 \strokec5 , pps: \cf11 \strokec11 1\cf0 \strokec5 , count: \cf11 \strokec11 0\cf0 \strokec5 , desc: \cf9 \strokec9 "Fait du chasse-neige lentement."\cf0 \strokec5  \},\cb1 \
-\cb3             \{ id: \cf9 \strokec9 'b2'\cf0 \strokec5 , name: \cf9 \strokec9 "T\'e9l\'e9ski"\cf0 \strokec5 , icon: \cf9 \strokec9 "\uc0\u55357 \u56992 "\cf0 \strokec5 , baseCost: \cf11 \strokec11 100\cf0 \strokec5 , pps: \cf11 \strokec11 5\cf0 \strokec5 , count: \cf11 \strokec11 0\cf0 \strokec5 , desc: \cf9 \strokec9 "Tire un skieur en haut de la pente."\cf0 \strokec5  \},\cb1 \
-\cb3             \{ id: \cf9 \strokec9 'b3'\cf0 \strokec5 , name: \cf9 \strokec9 "Moniteur"\cf0 \strokec5 , icon: \cf9 \strokec9 "\uc0\u9975 \u65039 "\cf0 \strokec5 , baseCost: \cf11 \strokec11 1100\cf0 \strokec5 , pps: \cf11 \strokec11 20\cf0 \strokec5 , count: \cf11 \strokec11 0\cf0 \strokec5 , desc: \cf9 \strokec9 "Enseigne aux autres comment skier."\cf0 \strokec5  \},\cb1 \
-\cb3             \{ id: \cf9 \strokec9 'b4'\cf0 \strokec5 , name: \cf9 \strokec9 "T\'e9l\'e9si\'e8ge"\cf0 \strokec5 , icon: \cf9 \strokec9 "\uc0\u55357 \u56993 "\cf0 \strokec5 , baseCost: \cf11 \strokec11 12000\cf0 \strokec5 , pps: \cf11 \strokec11 100\cf0 \strokec5 , count: \cf11 \strokec11 0\cf0 \strokec5 , desc: \cf9 \strokec9 "Am\'e8ne beaucoup de monde en haut."\cf0 \strokec5  \},\cb1 \
-\cb3             \{ id: \cf9 \strokec9 'b5'\cf0 \strokec5 , name: \cf9 \strokec9 "Dameuse"\cf0 \strokec5 , icon: \cf9 \strokec9 "\uc0\u55357 \u56988 "\cf0 \strokec5 , baseCost: \cf11 \strokec11 130000\cf0 \strokec5 , pps: \cf11 \strokec11 600\cf0 \strokec5 , count: \cf11 \strokec11 0\cf0 \strokec5 , desc: \cf9 \strokec9 "Pr\'e9pare la piste parfaite."\cf0 \strokec5  \},\cb1 \
-\cb3             \{ id: \cf9 \strokec9 'b6'\cf0 \strokec5 , name: \cf9 \strokec9 "Station de Ski"\cf0 \strokec5 , icon: \cf9 \strokec9 "\uc0\u55356 \u57320 "\cf0 \strokec5 , baseCost: \cf11 \strokec11 1400000\cf0 \strokec5 , pps: \cf11 \strokec11 5000\cf0 \strokec5 , count: \cf11 \strokec11 0\cf0 \strokec5 , desc: \cf9 \strokec9 "Attire des milliers de skieurs."\cf0 \strokec5  \}\cb1 \
-\cb3         ];\cb1 \
-\
-\cb3         \cf8 \strokec8 const\cf0 \strokec5  upgrades = [\cb1 \
-\cb3             \cf12 \strokec12 // Am\'e9liorations de clics\cf0 \cb1 \strokec5 \
-\cb3             \{ id: \cf9 \strokec9 'u1'\cf0 \strokec5 , type: \cf9 \strokec9 'click'\cf0 \strokec5 , name: \cf9 \strokec9 "Fartage Basique"\cf0 \strokec5 , icon: \cf9 \strokec9 "\uc0\u55357 \u56687 \u65039 "\cf0 \strokec5 , cost: \cf11 \strokec11 100\cf0 \strokec5 , powerBonus: \cf11 \strokec11 1\cf0 \strokec5 , reqSkis: \cf11 \strokec11 50\cf0 \strokec5 , unlocked: \cf8 \strokec8 false\cf0 \strokec5 , owned: \cf8 \strokec8 false\cf0 \strokec5 , desc: \cf9 \strokec9 "+1 par clic"\cf0 \strokec5  \},\cb1 \
-\cb3             \{ id: \cf9 \strokec9 'u2'\cf0 \strokec5 , type: \cf9 \strokec9 'click'\cf0 \strokec5 , name: \cf9 \strokec9 "B\'e2tons A\'e9rodynamiques"\cf0 \strokec5 , icon: \cf9 \strokec9 "\uc0\u55358 \u56751 "\cf0 \strokec5 , cost: \cf11 \strokec11 500\cf0 \strokec5 , powerBonus: \cf11 \strokec11 3\cf0 \strokec5 , reqSkis: \cf11 \strokec11 250\cf0 \strokec5 , unlocked: \cf8 \strokec8 false\cf0 \strokec5 , owned: \cf8 \strokec8 false\cf0 \strokec5 , desc: \cf9 \strokec9 "+3 par clic"\cf0 \strokec5  \},\cb1 \
-\cb3             \{ id: \cf9 \strokec9 'u3'\cf0 \strokec5 , type: \cf9 \strokec9 'click'\cf0 \strokec5 , name: \cf9 \strokec9 "Skis Profil\'e9s"\cf0 \strokec5 , icon: \cf9 \strokec9 "\uc0\u55356 \u57279 "\cf0 \strokec5 , cost: \cf11 \strokec11 2500\cf0 \strokec5 , powerBonus: \cf11 \strokec11 10\cf0 \strokec5 , reqSkis: \cf11 \strokec11 1000\cf0 \strokec5 , unlocked: \cf8 \strokec8 false\cf0 \strokec5 , owned: \cf8 \strokec8 false\cf0 \strokec5 , desc: \cf9 \strokec9 "+10 par clic"\cf0 \strokec5  \},\cb1 \
-\cb3             \{ id: \cf9 \strokec9 'u4'\cf0 \strokec5 , type: \cf9 \strokec9 'click'\cf0 \strokec5 , name: \cf9 \strokec9 "Combinaison Pro"\cf0 \strokec5 , icon: \cf9 \strokec9 "\uc0\u55356 \u57277 "\cf0 \strokec5 , cost: \cf11 \strokec11 10000\cf0 \strokec5 , powerMultiplier: \cf11 \strokec11 2\cf0 \strokec5 , reqSkis: \cf11 \strokec11 5000\cf0 \strokec5 , unlocked: \cf8 \strokec8 false\cf0 \strokec5 , owned: \cf8 \strokec8 false\cf0 \strokec5 , desc: \cf9 \strokec9 "Puissance de clic x2"\cf0 \strokec5  \},\cb1 \
-\cb3             \cb1 \
-\cb3             \cf12 \strokec12 // Am\'e9liorations de B\'e2timents (Novices)\cf0 \cb1 \strokec5 \
-\cb3             \{ id: \cf9 \strokec9 'ub1_1'\cf0 \strokec5 , type: \cf9 \strokec9 'building'\cf0 \strokec5 , bId: \cf9 \strokec9 'b1'\cf0 \strokec5 , name: \cf9 \strokec9 "Gants Chauds"\cf0 \strokec5 , icon: \cf9 \strokec9 "\uc0\u55358 \u56804 "\cf0 \strokec5 , cost: \cf11 \strokec11 150\cf0 \strokec5 , mult: \cf11 \strokec11 2\cf0 \strokec5 , reqBId: \cf9 \strokec9 'b1'\cf0 \strokec5 , reqBCount: \cf11 \strokec11 1\cf0 \strokec5 , unlocked: \cf8 \strokec8 false\cf0 \strokec5 , owned: \cf8 \strokec8 false\cf0 \strokec5 , desc: \cf9 \strokec9 "Les Novices produisent 2x plus."\cf0 \strokec5  \},\cb1 \
-\cb3             \{ id: \cf9 \strokec9 'ub1_2'\cf0 \strokec5 , type: \cf9 \strokec9 'building'\cf0 \strokec5 , bId: \cf9 \strokec9 'b1'\cf0 \strokec5 , name: \cf9 \strokec9 "Casque Profil\'e9"\cf0 \strokec5 , icon: \cf9 \strokec9 "\uc0\u55358 \u56982 "\cf0 \strokec5 , cost: \cf11 \strokec11 1500\cf0 \strokec5 , mult: \cf11 \strokec11 2\cf0 \strokec5 , reqBId: \cf9 \strokec9 'b1'\cf0 \strokec5 , reqBCount: \cf11 \strokec11 10\cf0 \strokec5 , unlocked: \cf8 \strokec8 false\cf0 \strokec5 , owned: \cf8 \strokec8 false\cf0 \strokec5 , desc: \cf9 \strokec9 "Les Novices produisent 2x plus."\cf0 \strokec5  \},\cb1 \
-\cb3             \cb1 \
-\cb3             \cf12 \strokec12 // Am\'e9liorations de B\'e2timents (T\'e9l\'e9skis)\cf0 \cb1 \strokec5 \
-\cb3             \{ id: \cf9 \strokec9 'ub2_1'\cf0 \strokec5 , type: \cf9 \strokec9 'building'\cf0 \strokec5 , bId: \cf9 \strokec9 'b2'\cf0 \strokec5 , name: \cf9 \strokec9 "C\'e2ble Renforc\'e9"\cf0 \strokec5 , icon: \cf9 \strokec9 "\uc0\u55357 \u56599 "\cf0 \strokec5 , cost: \cf11 \strokec11 1000\cf0 \strokec5 , mult: \cf11 \strokec11 2\cf0 \strokec5 , reqBId: \cf9 \strokec9 'b2'\cf0 \strokec5 , reqBCount: \cf11 \strokec11 1\cf0 \strokec5 , unlocked: \cf8 \strokec8 false\cf0 \strokec5 , owned: \cf8 \strokec8 false\cf0 \strokec5 , desc: \cf9 \strokec9 "Les T\'e9l\'e9skis produisent 2x plus."\cf0 \strokec5  \},\cb1 \
-\cb3             \cb1 \
-\cb3             \cf12 \strokec12 // Am\'e9liorations de B\'e2timents (Moniteurs)\cf0 \cb1 \strokec5 \
-\cb3             \{ id: \cf9 \strokec9 'ub3_1'\cf0 \strokec5 , type: \cf9 \strokec9 'building'\cf0 \strokec5 , bId: \cf9 \strokec9 'b3'\cf0 \strokec5 , name: \cf9 \strokec9 "M\'e9gaphone"\cf0 \strokec5 , icon: \cf9 \strokec9 "\uc0\u55357 \u56547 "\cf0 \strokec5 , cost: \cf11 \strokec11 11000\cf0 \strokec5 , mult: \cf11 \strokec11 2\cf0 \strokec5 , reqBId: \cf9 \strokec9 'b3'\cf0 \strokec5 , reqBCount: \cf11 \strokec11 1\cf0 \strokec5 , unlocked: \cf8 \strokec8 false\cf0 \strokec5 , owned: \cf8 \strokec8 false\cf0 \strokec5 , desc: \cf9 \strokec9 "Les Moniteurs produisent 2x plus."\cf0 \strokec5  \},\cb1 \
-\cb3             \{ id: \cf9 \strokec9 'ub3_2'\cf0 \strokec5 , type: \cf9 \strokec9 'building'\cf0 \strokec5 , bId: \cf9 \strokec9 'b3'\cf0 \strokec5 , name: \cf9 \strokec9 "Piste Rouge"\cf0 \strokec5 , icon: \cf9 \strokec9 "\uc0\u55357 \u56628 "\cf0 \strokec5 , cost: \cf11 \strokec11 55000\cf0 \strokec5 , mult: \cf11 \strokec11 2\cf0 \strokec5 , reqBId: \cf9 \strokec9 'b3'\cf0 \strokec5 , reqBCount: \cf11 \strokec11 10\cf0 \strokec5 , unlocked: \cf8 \strokec8 false\cf0 \strokec5 , owned: \cf8 \strokec8 false\cf0 \strokec5 , desc: \cf9 \strokec9 "Les Moniteurs produisent 2x plus."\cf0 \strokec5  \},\cb1 \
-\
-\cb3             \cf12 \strokec12 // Am\'e9liorations Globales\cf0 \cb1 \strokec5 \
-\cb3             \{ id: \cf9 \strokec9 'ug_1'\cf0 \strokec5 , type: \cf9 \strokec9 'global'\cf0 \strokec5 , name: \cf9 \strokec9 "Fibre de Carbone"\cf0 \strokec5 , icon: \cf9 \strokec9 "\uc0\u55358 \u56812 "\cf0 \strokec5 , cost: \cf11 \strokec11 50000\cf0 \strokec5 , mult: \cf11 \strokec11 1.1\cf0 \strokec5 , reqSkis: \cf11 \strokec11 20000\cf0 \strokec5 , unlocked: \cf8 \strokec8 false\cf0 \strokec5 , owned: \cf8 \strokec8 false\cf0 \strokec5 , desc: \cf9 \strokec9 "Toute la production +10%."\cf0 \strokec5  \},\cb1 \
-\cb3             \{ id: \cf9 \strokec9 'ug_2'\cf0 \strokec5 , type: \cf9 \strokec9 'global'\cf0 \strokec5 , name: \cf9 \strokec9 "Saison d'Hiver"\cf0 \strokec5 , icon: \cf9 \strokec9 "\uc0\u55356 \u57128 \u65039 "\cf0 \strokec5 , cost: \cf11 \strokec11 1000000\cf0 \strokec5 , mult: \cf11 \strokec11 1.5\cf0 \strokec5 , reqSkis: \cf11 \strokec11 500000\cf0 \strokec5 , unlocked: \cf8 \strokec8 false\cf0 \strokec5 , owned: \cf8 \strokec8 false\cf0 \strokec5 , desc: \cf9 \strokec9 "Toute la production +50% !"\cf0 \strokec5  \}\cb1 \
-\cb3         ];\cb1 \
-\
-\cb3         \cf12 \strokec12 /* --- ELEMENTS DU DOM --- */\cf0 \cb1 \strokec5 \
-\cb3         \cf8 \strokec8 const\cf0 \strokec5  scoreDisplay = document.getElementById(\cf9 \strokec9 'score-display'\cf0 \strokec5 );\cb1 \
-\cb3         \cf8 \strokec8 const\cf0 \strokec5  ppsDisplay = document.getElementById(\cf9 \strokec9 'pps-display'\cf0 \strokec5 );\cb1 \
-\cb3         \cf8 \strokec8 const\cf0 \strokec5  mainSki = document.getElementById(\cf9 \strokec9 'main-ski'\cf0 \strokec5 );\cb1 \
-\cb3         \cf8 \strokec8 const\cf0 \strokec5  clickZone = document.getElementById(\cf9 \strokec9 'click-zone'\cf0 \strokec5 );\cb1 \
-\cb3         \cf8 \strokec8 const\cf0 \strokec5  shopContainer = document.getElementById(\cf9 \strokec9 'shop-container'\cf0 \strokec5 );\cb1 \
-\cb3         \cf8 \strokec8 const\cf0 \strokec5  upgradesContainer = document.getElementById(\cf9 \strokec9 'upgrades-container'\cf0 \strokec5 );\cb1 \
-\cb3         \cf8 \strokec8 const\cf0 \strokec5  saveNotification = document.getElementById(\cf9 \strokec9 'save-notification'\cf0 \strokec5 );\cb1 \
-\cb3         \cf8 \strokec8 const\cf0 \strokec5  buffDisplay = document.getElementById(\cf9 \strokec9 'buff-display'\cf0 \strokec5 );\cb1 \
-\cb3         \cf8 \strokec8 const\cf0 \strokec5  buffName = document.getElementById(\cf9 \strokec9 'buff-name'\cf0 \strokec5 );\cb1 \
-\cb3         \cf8 \strokec8 const\cf0 \strokec5  buffTimer = document.getElementById(\cf9 \strokec9 'buff-timer'\cf0 \strokec5 );\cb1 \
-\cb3         \cf8 \strokec8 const\cf0 \strokec5  badgesContainer = document.getElementById(\cf9 \strokec9 'badges-container'\cf0 \strokec5 );\cb1 \
-\
-\cb3         \cf12 \strokec12 /* --- NOUVEAUTES : BADGES ET SKI DORE --- */\cf0 \cb1 \strokec5 \
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  checkBadges() \{\cb1 \
-\cb3             \cf8 \strokec8 let\cf0 \strokec5  newBadgeEarned = \cf8 \strokec8 false\cf0 \strokec5 ;\cb1 \
-\cb3             badges.forEach(b => \{\cb1 \
-\cb3                 \cf8 \strokec8 if\cf0 \strokec5  (!b.earned) \{\cb1 \
-\cb3                     \cf8 \strokec8 if\cf0 \strokec5  (b.reqTotal && gameState.totalSkis >= b.reqTotal) b.earned = \cf8 \strokec8 true\cf0 \strokec5 ;\cb1 \
-\cb3                     \cf8 \strokec8 if\cf0 \strokec5  (b.reqClicks && b.progress >= b.reqClicks) b.earned = \cf8 \strokec8 true\cf0 \strokec5 ;\cb1 \
-\cb3                     \cf8 \strokec8 if\cf0 \strokec5  (b.reqGolden && b.progress >= b.reqGolden) b.earned = \cf8 \strokec8 true\cf0 \strokec5 ;\cb1 \
-\cb3                     \cb1 \
-\cb3                     \cf8 \strokec8 if\cf0 \strokec5  (b.earned) \{\cb1 \
-\cb3                         newBadgeEarned = \cf8 \strokec8 true\cf0 \strokec5 ;\cb1 \
-\cb3                         showNotification(\cf9 \strokec9 `\uc0\u55356 \u57286  Badge D\'e9bloqu\'e9 : \cf0 \strokec5 $\{b.name\}\cf9 \strokec9  \cf0 \strokec5 $\{b.icon\}\cf9 \strokec9 `\cf0 \strokec5 );\cb1 \
-\cb3                     \}\cb1 \
-\cb3                 \}\cb1 \
-\cb3             \});\cb1 \
-\cb3             \cf8 \strokec8 if\cf0 \strokec5  (newBadgeEarned) renderBadges();\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  showNotification(text) \{\cb1 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  notif = document.createElement(\cf9 \strokec9 'div'\cf0 \strokec5 );\cb1 \
-\cb3             notif.className = \cf9 \strokec9 "fixed top-8 left-1/2 transform -translate-x-1/2 bg-yellow-400 text-yellow-900 px-6 py-3 rounded-full shadow-2xl z-[100] font-bold animate-bounce"\cf0 \strokec5 ;\cb1 \
-\cb3             notif.innerText = text;\cb1 \
-\cb3             document.body.appendChild(notif);\cb1 \
-\cb3             setTimeout(() => notif.remove(), \cf11 \strokec11 4000\cf0 \strokec5 );\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  renderBadges() \{\cb1 \
-\cb3             badgesContainer.innerHTML = \cf9 \strokec9 ''\cf0 \strokec5 ;\cb1 \
-\cb3             badges.forEach(b => \{\cb1 \
-\cb3                 \cf8 \strokec8 const\cf0 \strokec5  el = document.createElement(\cf9 \strokec9 'div'\cf0 \strokec5 );\cb1 \
-\cb3                 el.className = \cf9 \strokec9 `badge \cf0 \strokec5 $\{b.earned ? \cf9 \strokec9 'unlocked'\cf0 \strokec5  : \cf9 \strokec9 ''\cf0 \strokec5 \}\cf9 \strokec9 `\cf0 \strokec5 ;\cb1 \
-\cb3                 el.innerHTML = \cf9 \strokec9 `\cf0 \strokec5 $\{b.icon\}\cf9 \strokec9  <span class="tooltip"><b>\cf0 \strokec5 $\{b.name\}\cf9 \strokec9 </b><br/>\cf0 \strokec5 $\{b.desc\}\cf9 \strokec9 </span>`\cf0 \strokec5 ;\cb1 \
-\cb3                 badgesContainer.appendChild(el);\cb1 \
-\cb3             \});\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  spawnGoldenSki() \{\cb1 \
-\cb3             \cf8 \strokec8 if\cf0 \strokec5  (goldenSkiActive) \cf8 \strokec8 return\cf0 \strokec5 ;\cb1 \
-\cb3             goldenSkiActive = \cf8 \strokec8 true\cf0 \strokec5 ;\cb1 \
-\cb3             \cb1 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  ski = document.createElement(\cf9 \strokec9 'div'\cf0 \strokec5 );\cb1 \
-\cb3             ski.className = \cf9 \strokec9 'golden-ski'\cf0 \strokec5 ;\cb1 \
-\cb3             ski.innerHTML = \cf9 \strokec9 '\uc0\u10024 \u55356 \u57279 \u10024 '\cf0 \strokec5 ;\cb1 \
-\cb3             \cb1 \
-\cb3             \cf12 \strokec12 // Position al\'e9atoire (en \'e9vitant les bords extr\'eames)\cf0 \cb1 \strokec5 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  x = \cf13 \strokec13 Math\cf0 \strokec5 .random() * (window.innerWidth - \cf11 \strokec11 200\cf0 \strokec5 ) + \cf11 \strokec11 50\cf0 \strokec5 ;\cb1 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  y = \cf13 \strokec13 Math\cf0 \strokec5 .random() * (window.innerHeight - \cf11 \strokec11 200\cf0 \strokec5 ) + \cf11 \strokec11 50\cf0 \strokec5 ;\cb1 \
-\cb3             \cb1 \
-\cb3             ski.style.left = \cf9 \strokec9 `\cf0 \strokec5 $\{x\}\cf9 \strokec9 px`\cf0 \strokec5 ;\cb1 \
-\cb3             ski.style.top = \cf9 \strokec9 `\cf0 \strokec5 $\{y\}\cf9 \strokec9 px`\cf0 \strokec5 ;\cb1 \
-\cb3             \cb1 \
-\cb3             \cf12 \strokec12 // Dispara\'eet apr\'e8s 15 secondes s'il n'est pas cliqu\'e9\cf0 \cb1 \strokec5 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  expireTimer = setTimeout(() => \{\cb1 \
-\cb3                 \cf8 \strokec8 if\cf0 \strokec5 (ski.parentElement) ski.remove();\cb1 \
-\cb3                 goldenSkiActive = \cf8 \strokec8 false\cf0 \strokec5 ;\cb1 \
-\cb3                 resetGoldenTimer();\cb1 \
-\cb3             \}, \cf11 \strokec11 15000\cf0 \strokec5 );\cb1 \
-\cb3             \cb1 \
-\cb3             ski.onclick = (e) => \{\cb1 \
-\cb3                 clearTimeout(expireTimer);\cb1 \
-\cb3                 ski.remove();\cb1 \
-\cb3                 goldenSkiActive = \cf8 \strokec8 false\cf0 \strokec5 ;\cb1 \
-\cb3                 resetGoldenTimer();\cb1 \
-\cb3                 \cb1 \
-\cb3                 \cf12 \strokec12 // V\'e9rifier le succ\'e8s de clic sur ski dor\'e9\cf0 \cb1 \strokec5 \
-\cb3                 \cf8 \strokec8 const\cf0 \strokec5  badge = badges.find(b => b.id === \cf9 \strokec9 'bdg5'\cf0 \strokec5 );\cb1 \
-\cb3                 \cf8 \strokec8 if\cf0 \strokec5 (badge && !badge.earned) badge.progress++;\cb1 \
-\cb3                 checkBadges();\cb1 \
-\
-\cb3                 triggerGoldenEffect(e.clientX, e.clientY);\cb1 \
-\cb3             \};\cb1 \
-\cb3             \cb1 \
-\cb3             document.body.appendChild(ski);\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  resetGoldenTimer() \{\cb1 \
-\cb3             \cf12 \strokec12 // Appara\'eet al\'e9atoirement entre 5 et 10 minutes (300 \'e0 600 secondes)\cf0 \cb1 \strokec5 \
-\cb3             goldenSkiTimer = \cf13 \strokec13 Math\cf0 \strokec5 .random() * \cf11 \strokec11 300\cf0 \strokec5  + \cf11 \strokec11 300\cf0 \strokec5 ; \cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  triggerGoldenEffect(x, y) \{\cb1 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  r = \cf13 \strokec13 Math\cf0 \strokec5 .random();\cb1 \
-\cb3             \cf8 \strokec8 if\cf0 \strokec5  (r < \cf11 \strokec11 0.4\cf0 \strokec5 ) \{\cb1 \
-\cb3                 \cf12 \strokec12 // Folie de la glisse : x7 PPS pendant 60s\cf0 \cb1 \strokec5 \
-\cb3                 applyBuff(\cf9 \strokec9 "Folie de la Glisse (PPS x7)"\cf0 \strokec5 , \cf11 \strokec11 60\cf0 \strokec5 , \cf11 \strokec11 1\cf0 \strokec5 , \cf11 \strokec11 7\cf0 \strokec5 );\cb1 \
-\cb3                 createFloatingText(x, y, \cf9 \strokec9 "Folie de la Glisse !"\cf0 \strokec5 );\cb1 \
-\cb3             \} \cf8 \strokec8 else\cf0 \strokec5  \cf8 \strokec8 if\cf0 \strokec5  (r < \cf11 \strokec11 0.8\cf0 \strokec5 ) \{\cb1 \
-\cb3                 \cf12 \strokec12 // Avalanche de skis : Gain direct (15 min de PPS)\cf0 \cb1 \strokec5 \
-\cb3                 \cf12 \strokec12 // Minimum 100 skis pour le d\'e9but de jeu\cf0 \cb1 \strokec5 \
-\cb3                 \cf8 \strokec8 const\cf0 \strokec5  gain = \cf13 \strokec13 Math\cf0 \strokec5 .max(\cf11 \strokec11 100\cf0 \strokec5 , gameState.skisPerSecond * \cf11 \strokec11 900\cf0 \strokec5 );\cb1 \
-\cb3                 gameState.skis += gain;\cb1 \
-\cb3                 gameState.totalSkis += gain;\cb1 \
-\cb3                 createFloatingText(x, y, \cf9 \strokec9 `+\cf0 \strokec5 $\{formatNumber(gain)\}\cf9 \strokec9  skis !`\cf0 \strokec5 );\cb1 \
-\cb3                 updateUI();\cb1 \
-\cb3             \} \cf8 \strokec8 else\cf0 \strokec5  \{\cb1 \
-\cb3                 \cf12 \strokec12 // Temp\'eate de clics : x77 Clic pendant 15s\cf0 \cb1 \strokec5 \
-\cb3                 applyBuff(\cf9 \strokec9 "Temp\'eate de Clics (Clic x77)"\cf0 \strokec5 , \cf11 \strokec11 15\cf0 \strokec5 , \cf11 \strokec11 77\cf0 \strokec5 , \cf11 \strokec11 1\cf0 \strokec5 );\cb1 \
-\cb3                 createFloatingText(x, y, \cf9 \strokec9 "Temp\'eate de Clics !"\cf0 \strokec5 );\cb1 \
-\cb3             \}\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  applyBuff(name, duration, clickMult, ppsMult) \{\cb1 \
-\cb3             gameState.activeBuff = name;\cb1 \
-\cb3             gameState.buffTimeLeft = duration;\cb1 \
-\cb3             gameState.buffClickMultiplier = clickMult;\cb1 \
-\cb3             gameState.buffPPSMultiplier = ppsMult;\cb1 \
-\cb3             \cb1 \
-\cb3             buffDisplay.classList.remove(\cf9 \strokec9 'hidden'\cf0 \strokec5 );\cb1 \
-\cb3             buffName.innerText = name;\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  checkUpgrades() \{\cb1 \
-\cb3             \cf8 \strokec8 let\cf0 \strokec5  renderNeeded = \cf8 \strokec8 false\cf0 \strokec5 ;\cb1 \
-\cb3             upgrades.forEach(u => \{\cb1 \
-\cb3                 \cf8 \strokec8 if\cf0 \strokec5  (!u.owned && !u.unlocked) \{\cb1 \
-\cb3                     \cf8 \strokec8 if\cf0 \strokec5  (u.reqSkis && gameState.totalSkis >= u.reqSkis) \{\cb1 \
-\cb3                         u.unlocked = \cf8 \strokec8 true\cf0 \strokec5 ;\cb1 \
-\cb3                         renderNeeded = \cf8 \strokec8 true\cf0 \strokec5 ;\cb1 \
-\cb3                     \} \cf8 \strokec8 else\cf0 \strokec5  \cf8 \strokec8 if\cf0 \strokec5  (u.reqBId) \{\cb1 \
-\cb3                         \cf8 \strokec8 const\cf0 \strokec5  b = buildings.find(x => x.id === u.reqBId);\cb1 \
-\cb3                         \cf8 \strokec8 if\cf0 \strokec5  (b && b.count >= u.reqBCount) \{\cb1 \
-\cb3                             u.unlocked = \cf8 \strokec8 true\cf0 \strokec5 ;\cb1 \
-\cb3                             renderNeeded = \cf8 \strokec8 true\cf0 \strokec5 ;\cb1 \
-\cb3                         \}\cb1 \
-\cb3                     \}\cb1 \
-\cb3                 \}\cb1 \
-\cb3             \});\cb1 \
-\cb3             \cf8 \strokec8 if\cf0 \strokec5  (renderNeeded) renderUpgrades();\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf12 \strokec12 /* --- LOGIQUE DE CALCUL --- */\cf0 \cb1 \strokec5 \
-\cb3         \cf12 \strokec12 // NOUVEAU : Calcule le prix pour l'achat de plusieurs b\'e2timents\cf0 \cb1 \strokec5 \
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  getCumulativeCost(building, amount) \{\cb1 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  \cf13 \strokec13 F\cf0 \strokec5  = \cf11 \strokec11 1.15\cf0 \strokec5 ;\cb1 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  cost = building.baseCost * \cf13 \strokec13 Math\cf0 \strokec5 .pow(\cf13 \strokec13 F\cf0 \strokec5 , building.count) * ((\cf13 \strokec13 Math\cf0 \strokec5 .pow(\cf13 \strokec13 F\cf0 \strokec5 , amount) - \cf11 \strokec11 1\cf0 \strokec5 ) / (\cf13 \strokec13 F\cf0 \strokec5  - \cf11 \strokec11 1\cf0 \strokec5 ));\cb1 \
-\cb3             \cf8 \strokec8 return\cf0 \strokec5  \cf13 \strokec13 Math\cf0 \strokec5 .floor(cost);\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf12 \strokec12 // NOUVEAU : Calcule la valeur de revente (50% du prix d'achat initial)\cf0 \cb1 \strokec5 \
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  getSellReturn(building, amount) \{\cb1 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  actualAmount = \cf13 \strokec13 Math\cf0 \strokec5 .min(amount, building.count);\cb1 \
-\cb3             \cf8 \strokec8 if\cf0 \strokec5  (actualAmount === \cf11 \strokec11 0\cf0 \strokec5 ) \cf8 \strokec8 return\cf0 \strokec5  \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  \cf13 \strokec13 F\cf0 \strokec5  = \cf11 \strokec11 1.15\cf0 \strokec5 ;\cb1 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  cost = building.baseCost * \cf13 \strokec13 Math\cf0 \strokec5 .pow(\cf13 \strokec13 F\cf0 \strokec5 , building.count - actualAmount) * ((\cf13 \strokec13 Math\cf0 \strokec5 .pow(\cf13 \strokec13 F\cf0 \strokec5 , actualAmount) - \cf11 \strokec11 1\cf0 \strokec5 ) / (\cf13 \strokec13 F\cf0 \strokec5  - \cf11 \strokec11 1\cf0 \strokec5 ));\cb1 \
-\cb3             \cf8 \strokec8 return\cf0 \strokec5  \cf13 \strokec13 Math\cf0 \strokec5 .floor(cost * \cf11 \strokec11 0.5\cf0 \strokec5 );\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  calculatePPS() \{\cb1 \
-\cb3             \cf8 \strokec8 let\cf0 \strokec5  pps = \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
-\cb3             \cf8 \strokec8 let\cf0 \strokec5  globalMult = \cf11 \strokec11 1\cf0 \strokec5 ;\cb1 \
-\
-\cb3             \cf12 \strokec12 // Multiplicateurs globaux\cf0 \cb1 \strokec5 \
-\cb3             upgrades.forEach(u => \{\cb1 \
-\cb3                 \cf8 \strokec8 if\cf0 \strokec5  (u.owned && u.type === \cf9 \strokec9 'global'\cf0 \strokec5 ) globalMult *= u.mult;\cb1 \
-\cb3             \});\cb1 \
-\
-\cb3             buildings.forEach(b => \{\cb1 \
-\cb3                 \cf8 \strokec8 let\cf0 \strokec5  buildingMult = \cf11 \strokec11 1\cf0 \strokec5 ;\cb1 \
-\cb3                 \cf12 \strokec12 // Multiplicateurs sp\'e9cifiques au b\'e2timent\cf0 \cb1 \strokec5 \
-\cb3                 upgrades.forEach(u => \{\cb1 \
-\cb3                     \cf8 \strokec8 if\cf0 \strokec5  (u.owned && u.type === \cf9 \strokec9 'building'\cf0 \strokec5  && u.bId === b.id) \{\cb1 \
-\cb3                         buildingMult *= u.mult;\cb1 \
-\cb3                     \}\cb1 \
-\cb3                 \});\cb1 \
-\cb3                 pps += b.pps * b.count * buildingMult;\cb1 \
-\cb3             \});\cb1 \
-\
-\cb3             gameState.skisPerSecond = pps * globalMult;\cb1 \
-\cb3             ppsDisplay.innerText = formatNumber(gameState.skisPerSecond);\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  calculateClickPower() \{\cb1 \
-\cb3             \cf8 \strokec8 let\cf0 \strokec5  power = \cf11 \strokec11 1\cf0 \strokec5 ;\cb1 \
-\cb3             \cf8 \strokec8 let\cf0 \strokec5  multiplier = \cf11 \strokec11 1\cf0 \strokec5 ;\cb1 \
-\cb3             upgrades.forEach(u => \{\cb1 \
-\cb3                 \cf8 \strokec8 if\cf0 \strokec5  (u.owned && u.type === \cf9 \strokec9 'click'\cf0 \strokec5 ) \{\cb1 \
-\cb3                     \cf8 \strokec8 if\cf0 \strokec5  (u.powerBonus) power += u.powerBonus;\cb1 \
-\cb3                     \cf8 \strokec8 if\cf0 \strokec5  (u.powerMultiplier) multiplier *= u.powerMultiplier;\cb1 \
-\cb3                 \}\cb1 \
-\cb3             \});\cb1 \
-\cb3             gameState.clickPower = power * multiplier;\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  formatNumber(num) \{\cb1 \
-\cb3             \cf8 \strokec8 if\cf0 \strokec5  (num < \cf11 \strokec11 1000\cf0 \strokec5 ) \cf8 \strokec8 return\cf0 \strokec5  \cf13 \strokec13 Math\cf0 \strokec5 .floor(num).toString();\cb1 \
-\cb3             \cf8 \strokec8 if\cf0 \strokec5  (num < \cf11 \strokec11 1000000\cf0 \strokec5 ) \cf8 \strokec8 return\cf0 \strokec5  (num / \cf11 \strokec11 1000\cf0 \strokec5 ).toFixed(\cf11 \strokec11 1\cf0 \strokec5 ) + \cf9 \strokec9 "k"\cf0 \strokec5 ;\cb1 \
-\cb3             \cf8 \strokec8 if\cf0 \strokec5  (num < \cf11 \strokec11 1000000000\cf0 \strokec5 ) \cf8 \strokec8 return\cf0 \strokec5  (num / \cf11 \strokec11 1000000\cf0 \strokec5 ).toFixed(\cf11 \strokec11 2\cf0 \strokec5 ) + \cf9 \strokec9 "M"\cf0 \strokec5 ;\cb1 \
-\cb3             \cf8 \strokec8 return\cf0 \strokec5  (num / \cf11 \strokec11 1000000000\cf0 \strokec5 ).toFixed(\cf11 \strokec11 2\cf0 \strokec5 ) + \cf9 \strokec9 "Md"\cf0 \strokec5 ;\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf12 \strokec12 /* --- INTERACTION UTILISATEUR --- */\cf0 \cb1 \strokec5 \
-\cb3         mainSki.addEventListener(\cf9 \strokec9 'mousedown'\cf0 \strokec5 , (e) => \{\cb1 \
-\cb3             \cf8 \strokec8 if\cf0 \strokec5  (e.button !== \cf11 \strokec11 0\cf0 \strokec5 ) \cf8 \strokec8 return\cf0 \strokec5 ; \cf12 \strokec12 // Seulement clic gauche\cf0 \cb1 \strokec5 \
-\cb3             clickAction(e.clientX, e.clientY);\cb1 \
-\cb3         \});\cb1 \
-\
-\cb3         \cf12 \strokec12 // Support tactile\cf0 \cb1 \strokec5 \
-\cb3         mainSki.addEventListener(\cf9 \strokec9 'touchstart'\cf0 \strokec5 , (e) => \{\cb1 \
-\cb3             e.preventDefault(); \cf12 \strokec12 // Emp\'eache le double fire avec mousedown\cf0 \cb1 \strokec5 \
-\cb3             \cf8 \strokec8 for\cf0 \strokec5  (\cf8 \strokec8 let\cf0 \strokec5  i = \cf11 \strokec11 0\cf0 \strokec5 ; i < e.changedTouches.length; i++) \{\cb1 \
-\cb3                 clickAction(e.changedTouches[i].clientX, e.changedTouches[i].clientY);\cb1 \
-\cb3             \}\cb1 \
-\cb3         \}, \{passive: \cf8 \strokec8 false\cf0 \strokec5 \});\cb1 \
-\
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  clickAction(x, y) \{\cb1 \
-\cb3             \cf12 \strokec12 // Suivi du badge de clics\cf0 \cb1 \strokec5 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  clickBadge = badges.find(b => b.id === \cf9 \strokec9 'bdg4'\cf0 \strokec5 );\cb1 \
-\cb3             \cf8 \strokec8 if\cf0 \strokec5 (clickBadge && !clickBadge.earned) clickBadge.progress++;\cb1 \
-\cb3             checkBadges();\cb1 \
-\
-\cb3             \cf12 \strokec12 // Prendre en compte les multiplicateurs du Ski Dor\'e9\cf0 \cb1 \strokec5 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  actualClickPower = gameState.clickPower * gameState.buffClickMultiplier;\cb1 \
-\cb3             gameState.skis += actualClickPower;\cb1 \
-\cb3             gameState.totalSkis += actualClickPower;\cb1 \
-\cb3             \cb1 \
-\cb3             \cf12 \strokec12 // Effet visuel du clic\cf0 \cb1 \strokec5 \
-\cb3             createFloatingText(x, y, \cf9 \strokec9 `+\cf0 \strokec5 $\{formatNumber(actualClickPower)\}\cf9 \strokec9 `\cf0 \strokec5 );\cb1 \
-\cb3             \cb1 \
-\cb3             \cf12 \strokec12 // Un peu de rotation al\'e9atoire pour le feedback visuel\cf0 \cb1 \strokec5 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  randomRotation = (\cf13 \strokec13 Math\cf0 \strokec5 .random() - \cf11 \strokec11 0.5\cf0 \strokec5 ) * \cf11 \strokec11 20\cf0 \strokec5 ;\cb1 \
-\cb3             mainSki.style.transform = \cf9 \strokec9 `scale(0.9) rotate(\cf0 \strokec5 $\{randomRotation\}\cf9 \strokec9 deg)`\cf0 \strokec5 ;\cb1 \
-\cb3             setTimeout(() => \{\cb1 \
-\cb3                 mainSki.style.transform = \cf9 \strokec9 'scale(1) rotate(0deg)'\cf0 \strokec5 ;\cb1 \
-\cb3             \}, \cf11 \strokec11 50\cf0 \strokec5 );\cb1 \
-\
-\cb3             updateUI();\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  createFloatingText(x, y, text) \{\cb1 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  el = document.createElement(\cf9 \strokec9 'div'\cf0 \strokec5 );\cb1 \
-\cb3             el.className = \cf9 \strokec9 'floating-text font-title'\cf0 \strokec5 ;\cb1 \
-\cb3             el.innerText = text;\cb1 \
-\cb3             \cb1 \
-\cb3             \cf12 \strokec12 // Position relative \'e0 la zone de clic pour que \'e7a marche bien partout\cf0 \cb1 \strokec5 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  rect = clickZone.getBoundingClientRect();\cb1 \
-\cb3             \cb1 \
-\cb3             \cf12 \strokec12 // Si les coordonn\'e9es sont fournies (via event), on les utilise, sinon on centre\cf0 \cb1 \strokec5 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  posX = x ? (x - rect.left) : (rect.width / \cf11 \strokec11 2\cf0 \strokec5 );\cb1 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  posY = y ? (y - rect.top) : (rect.height / \cf11 \strokec11 2\cf0 \strokec5 );\cb1 \
-\
-\cb3             el.style.left = \cf9 \strokec9 `\cf0 \strokec5 $\{posX - \cf11 \strokec11 20\cf0 \strokec5  + (\cf13 \strokec13 Math\cf0 \strokec5 .random() * \cf11 \strokec11 40\cf0 \strokec5  - \cf11 \strokec11 20\cf0 \strokec5 )\}\cf9 \strokec9 px`\cf0 \strokec5 ;\cb1 \
-\cb3             el.style.top = \cf9 \strokec9 `\cf0 \strokec5 $\{posY - \cf11 \strokec11 20\cf0 \strokec5 \}\cf9 \strokec9 px`\cf0 \strokec5 ;\cb1 \
-\
-\cb3             clickZone.appendChild(el);\cb1 \
-\
-\cb3             \cf12 \strokec12 // Nettoyage apr\'e8s animation\cf0 \cb1 \strokec5 \
-\cb3             setTimeout(() => \{\cb1 \
-\cb3                 el.remove();\cb1 \
-\cb3             \}, \cf11 \strokec11 1000\cf0 \strokec5 );\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf12 \strokec12 /* --- GESTION DU MAGASIN ET MODES --- */\cf0 \cb1 \strokec5 \
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  setMode(buy) \{\cb1 \
-\cb3             isBuyMode = buy;\cb1 \
-\cb3             document.getElementById(\cf9 \strokec9 'mode-buy'\cf0 \strokec5 ).className = buy ? \cf9 \strokec9 "px-3 py-1 rounded-md bg-blue-500 text-white shadow transition-colors"\cf0 \strokec5  : \cf9 \strokec9 "px-3 py-1 rounded-md text-slate-500 hover:bg-slate-100 transition-colors"\cf0 \strokec5 ;\cb1 \
-\cb3             document.getElementById(\cf9 \strokec9 'mode-sell'\cf0 \strokec5 ).className = !buy ? \cf9 \strokec9 "px-3 py-1 rounded-md bg-red-500 text-white shadow transition-colors"\cf0 \strokec5  : \cf9 \strokec9 "px-3 py-1 rounded-md text-slate-500 hover:bg-slate-100 transition-colors"\cf0 \strokec5 ;\cb1 \
-\cb3             renderShop();\cb1 \
-\cb3             updateUI();\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  setMultiplier(mult) \{\cb1 \
-\cb3             buyMultiplier = mult;\cb1 \
-\cb3             document.querySelectorAll(\cf9 \strokec9 '.mult-btn'\cf0 \strokec5 ).forEach(btn => \{\cb1 \
-\cb3                 btn.className = \cf9 \strokec9 "mult-btn px-2 py-1 rounded-md text-slate-500 hover:bg-slate-100 transition-colors"\cf0 \strokec5 ;\cb1 \
-\cb3             \});\cb1 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  activeBtn = document.getElementById(\cf9 \strokec9 `mult-\cf0 \strokec5 $\{mult\}\cf9 \strokec9 `\cf0 \strokec5 );\cb1 \
-\cb3             activeBtn.className = isBuyMode \cb1 \
-\cb3                 ? \cf9 \strokec9 "mult-btn px-2 py-1 rounded-md bg-blue-500 text-white shadow transition-colors"\cf0 \strokec5  \cb1 \
-\cb3                 : \cf9 \strokec9 "mult-btn px-2 py-1 rounded-md bg-red-500 text-white shadow transition-colors"\cf0 \strokec5 ;\cb1 \
-\cb3             renderShop();\cb1 \
-\cb3             updateUI();\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  interactBuilding(index) \{\cb1 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  building = buildings[index];\cb1 \
-\cb3             \cb1 \
-\cb3             \cf8 \strokec8 if\cf0 \strokec5  (isBuyMode) \{\cb1 \
-\cb3                 \cf8 \strokec8 const\cf0 \strokec5  cost = getCumulativeCost(building, buyMultiplier);\cb1 \
-\cb3                 \cf8 \strokec8 if\cf0 \strokec5  (gameState.skis >= cost) \{\cb1 \
-\cb3                     gameState.skis -= cost;\cb1 \
-\cb3                     building.count += buyMultiplier;\cb1 \
-\cb3                     calculatePPS();\cb1 \
-\cb3                     checkUpgrades();\cb1 \
-\cb3                     renderShop();\cb1 \
-\cb3                     updateUI();\cb1 \
-\cb3                 \}\cb1 \
-\cb3             \} \cf8 \strokec8 else\cf0 \strokec5  \{\cb1 \
-\cb3                 \cf8 \strokec8 const\cf0 \strokec5  actualAmount = \cf13 \strokec13 Math\cf0 \strokec5 .min(buyMultiplier, building.count);\cb1 \
-\cb3                 \cf8 \strokec8 if\cf0 \strokec5  (actualAmount > \cf11 \strokec11 0\cf0 \strokec5 ) \{\cb1 \
-\cb3                     \cf8 \strokec8 const\cf0 \strokec5  refund = getSellReturn(building, actualAmount);\cb1 \
-\cb3                     gameState.skis += refund;\cb1 \
-\cb3                     building.count -= actualAmount;\cb1 \
-\cb3                     calculatePPS();\cb1 \
-\cb3                     renderShop();\cb1 \
-\cb3                     updateUI();\cb1 \
-\cb3                 \}\cb1 \
-\cb3             \}\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  buyUpgrade(index) \{\cb1 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  upgrade = upgrades[index];\cb1 \
-\cb3             \cf8 \strokec8 if\cf0 \strokec5  (gameState.skis >= upgrade.cost && !upgrade.owned) \{\cb1 \
-\cb3                 gameState.skis -= upgrade.cost;\cb1 \
-\cb3                 upgrade.owned = \cf8 \strokec8 true\cf0 \strokec5 ;\cb1 \
-\cb3                 calculateClickPower();\cb1 \
-\cb3                 calculatePPS(); \cf12 \strokec12 // Au cas o\'f9 c'est une am\'e9lioration de b\'e2timent/globale\cf0 \cb1 \strokec5 \
-\cb3                 renderUpgrades();\cb1 \
-\cb3                 updateUI();\cb1 \
-\cb3             \}\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf12 \strokec12 /* --- AFFICHAGE ET RENDU --- */\cf0 \cb1 \strokec5 \
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  updateUI() \{\cb1 \
-\cb3             scoreDisplay.innerText = formatNumber(gameState.skis);\cb1 \
-\cb3             \cb1 \
-\cb3             \cf12 \strokec12 // B\'e2timents\cf0 \cb1 \strokec5 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  allShopButtons = document.querySelectorAll(\cf9 \strokec9 '.building-btn'\cf0 \strokec5 );\cb1 \
-\cb3             allShopButtons.forEach((btn, index) => \{\cb1 \
-\cb3                 \cf8 \strokec8 if\cf0 \strokec5  (isBuyMode) \{\cb1 \
-\cb3                     \cf8 \strokec8 const\cf0 \strokec5  cost = parseFloat(btn.dataset.cost);\cb1 \
-\cb3                     \cf8 \strokec8 if\cf0 \strokec5  (gameState.skis >= cost) \{\cb1 \
-\cb3                         btn.disabled = \cf8 \strokec8 false\cf0 \strokec5 ;\cb1 \
-\cb3                         btn.classList.remove(\cf9 \strokec9 'opacity-50'\cf0 \strokec5 , \cf9 \strokec9 'grayscale'\cf0 \strokec5 );\cb1 \
-\cb3                     \} \cf8 \strokec8 else\cf0 \strokec5  \{\cb1 \
-\cb3                         btn.disabled = \cf8 \strokec8 true\cf0 \strokec5 ;\cb1 \
-\cb3                         btn.classList.add(\cf9 \strokec9 'opacity-50'\cf0 \strokec5 , \cf9 \strokec9 'grayscale'\cf0 \strokec5 );\cb1 \
-\cb3                     \}\cb1 \
-\cb3                 \} \cf8 \strokec8 else\cf0 \strokec5  \{\cb1 \
-\cb3                     \cf8 \strokec8 const\cf0 \strokec5  b = buildings[index];\cb1 \
-\cb3                     \cf8 \strokec8 if\cf0 \strokec5  (b.count > \cf11 \strokec11 0\cf0 \strokec5 ) \{\cb1 \
-\cb3                         btn.disabled = \cf8 \strokec8 false\cf0 \strokec5 ;\cb1 \
-\cb3                         btn.classList.remove(\cf9 \strokec9 'opacity-50'\cf0 \strokec5 , \cf9 \strokec9 'grayscale'\cf0 \strokec5 );\cb1 \
-\cb3                     \} \cf8 \strokec8 else\cf0 \strokec5  \{\cb1 \
-\cb3                         btn.disabled = \cf8 \strokec8 true\cf0 \strokec5 ;\cb1 \
-\cb3                         btn.classList.add(\cf9 \strokec9 'opacity-50'\cf0 \strokec5 , \cf9 \strokec9 'grayscale'\cf0 \strokec5 );\cb1 \
-\cb3                     \}\cb1 \
-\cb3                 \}\cb1 \
-\cb3             \});\cb1 \
-\
-\cb3             \cf12 \strokec12 // Am\'e9liorations\cf0 \cb1 \strokec5 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  allUpgradeButtons = document.querySelectorAll(\cf9 \strokec9 '.upgrade-btn'\cf0 \strokec5 );\cb1 \
-\cb3             allUpgradeButtons.forEach(btn => \{\cb1 \
-\cb3                 \cf8 \strokec8 const\cf0 \strokec5  cost = parseFloat(btn.dataset.cost);\cb1 \
-\cb3                 \cf8 \strokec8 if\cf0 \strokec5  (gameState.skis >= cost) \{\cb1 \
-\cb3                     btn.disabled = \cf8 \strokec8 false\cf0 \strokec5 ;\cb1 \
-\cb3                     btn.classList.remove(\cf9 \strokec9 'opacity-50'\cf0 \strokec5 , \cf9 \strokec9 'grayscale'\cf0 \strokec5 );\cb1 \
-\cb3                 \} \cf8 \strokec8 else\cf0 \strokec5  \{\cb1 \
-\cb3                     btn.disabled = \cf8 \strokec8 true\cf0 \strokec5 ;\cb1 \
-\cb3                     btn.classList.add(\cf9 \strokec9 'opacity-50'\cf0 \strokec5 , \cf9 \strokec9 'grayscale'\cf0 \strokec5 );\cb1 \
-\cb3                 \}\cb1 \
-\cb3             \});\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  renderShop() \{\cb1 \
-\cb3             shopContainer.innerHTML = \cf9 \strokec9 ''\cf0 \strokec5 ;\cb1 \
-\cb3             \cb1 \
-\cb3             \cf12 \strokec12 // Calcul du multiplicateur global pour l'affichage pr\'e9cis\cf0 \cb1 \strokec5 \
-\cb3             \cf8 \strokec8 let\cf0 \strokec5  globalMult = \cf11 \strokec11 1\cf0 \strokec5 ;\cb1 \
-\cb3             upgrades.forEach(u => \{\cb1 \
-\cb3                 \cf8 \strokec8 if\cf0 \strokec5  (u.owned && u.type === \cf9 \strokec9 'global'\cf0 \strokec5 ) globalMult *= u.mult;\cb1 \
-\cb3             \});\cb1 \
-\
-\cb3             buildings.forEach((b, index) => \{\cb1 \
-\cb3                 \cf8 \strokec8 let\cf0 \strokec5  displayCost, priceColor, actionIcon, canAfford, baseBg;\cb1 \
-\cb3                 \cf8 \strokec8 const\cf0 \strokec5  actualAmount = \cf13 \strokec13 Math\cf0 \strokec5 .min(buyMultiplier, b.count);\cb1 \
-\
-\cb3                 \cf12 \strokec12 // Calcul du multiplicateur sp\'e9cifique \'e0 ce b\'e2timent\cf0 \cb1 \strokec5 \
-\cb3                 \cf8 \strokec8 let\cf0 \strokec5  buildingMult = \cf11 \strokec11 1\cf0 \strokec5 ;\cb1 \
-\cb3                 upgrades.forEach(u => \{\cb1 \
-\cb3                     \cf8 \strokec8 if\cf0 \strokec5  (u.owned && u.type === \cf9 \strokec9 'building'\cf0 \strokec5  && u.bId === b.id) \{\cb1 \
-\cb3                         buildingMult *= u.mult;\cb1 \
-\cb3                     \}\cb1 \
-\cb3                 \});\cb1 \
-\cb3                 \cb1 \
-\cb3                 \cf12 \strokec12 // Production par seconde pour 1 b\'e2timent et pour le total poss\'e9d\'e9\cf0 \cb1 \strokec5 \
-\cb3                 \cf8 \strokec8 const\cf0 \strokec5  currentPPS = b.pps * buildingMult * globalMult;\cb1 \
-\cb3                 \cf8 \strokec8 const\cf0 \strokec5  totalPPS = currentPPS * b.count;\cb1 \
-\
-\cb3                 \cf8 \strokec8 if\cf0 \strokec5  (isBuyMode) \{\cb1 \
-\cb3                     displayCost = getCumulativeCost(b, buyMultiplier);\cb1 \
-\cb3                     canAfford = gameState.skis >= displayCost;\cb1 \
-\cb3                     priceColor = canAfford ? \cf9 \strokec9 'text-green-600'\cf0 \strokec5  : \cf9 \strokec9 'text-red-500'\cf0 \strokec5 ;\cb1 \
-\cb3                     actionIcon = \cf9 \strokec9 "\uc0\u9975 \u65039 "\cf0 \strokec5 ;\cb1 \
-\cb3                     baseBg = canAfford ? \cf9 \strokec9 'bg-white border-blue-300 hover:border-blue-500'\cf0 \strokec5  : \cf9 \strokec9 'bg-slate-100 border-slate-200'\cf0 \strokec5 ;\cb1 \
-\cb3                 \} \cf8 \strokec8 else\cf0 \strokec5  \{\cb1 \
-\cb3                     displayCost = getSellReturn(b, actualAmount);\cb1 \
-\cb3                     canAfford = b.count > \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
-\cb3                     priceColor = canAfford ? \cf9 \strokec9 'text-yellow-600'\cf0 \strokec5  : \cf9 \strokec9 'text-slate-400'\cf0 \strokec5 ;\cb1 \
-\cb3                     actionIcon = \cf9 \strokec9 "\uc0\u55357 \u56496  +"\cf0 \strokec5 ;\cb1 \
-\cb3                     baseBg = canAfford ? \cf9 \strokec9 'bg-red-50 border-red-300 hover:border-red-500'\cf0 \strokec5  : \cf9 \strokec9 'bg-slate-100 border-slate-200'\cf0 \strokec5 ;\cb1 \
-\cb3                 \}\cb1 \
-\
-\cb3                 \cf8 \strokec8 const\cf0 \strokec5  btn = document.createElement(\cf9 \strokec9 'button'\cf0 \strokec5 );\cb1 \
-\cb3                 btn.className = \cf9 \strokec9 `building-btn w-full flex items-center justify-between p-3 rounded-xl border-2 transition-all duration-200 text-left hover:shadow-md \cf0 \strokec5 $\{baseBg\}\cf9 \strokec9 `\cf0 \strokec5 ;\cb1 \
-\cb3                 btn.dataset.cost = displayCost;\cb1 \
-\cb3                 btn.onclick = () => interactBuilding(index);\cb1 \
-\
-\cb3                 btn.innerHTML = \cf9 \strokec9 `\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                     <div class="flex items-center gap-3">\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                         <div class="text-3xl bg-blue-100 w-12 h-12 shrink-0 rounded-lg flex items-center justify-center shadow-inner">\cf0 \strokec5 $\{b.icon\}\cf9 \strokec9 </div>\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                         <div>\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                             <div class="font-bold text-slate-800 text-lg">\cf0 \strokec5 $\{b.name\}\cf9 \strokec9  <span class="text-sm font-normal text-slate-500">(x\cf0 \strokec5 $\{isBuyMode ? buyMultiplier : actualAmount\}\cf9 \strokec9 )</span></div>\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                             <div class="text-xs text-slate-500">\cf0 \strokec5 $\{b.desc\}\cf9 \strokec9 </div>\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                             <div class="text-[11px] text-blue-700 font-bold mb-1 mt-0.5 bg-blue-100/50 inline-block px-1.5 py-0.5 rounded border border-blue-200">\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                                 Produit \cf0 \strokec5 $\{formatNumber(currentPPS)\}\cf9 \strokec9 /s \cf0 \strokec5 $\{b.count > \cf11 \strokec11 0\cf0 \strokec5  ? \cf9 \strokec9 `<span class="text-blue-400/80 mx-1">|</span> Total: \cf0 \strokec5 $\{formatNumber(totalPPS)\}\cf9 \strokec9 /s`\cf0 \strokec5  : \cf9 \strokec9 ''\cf0 \strokec5 \}\cb1 \
-\cf9 \cb3 \strokec9                             </div>\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                             <div class="text-sm font-semibold \cf0 \strokec5 $\{priceColor\}\cf9 \strokec9  flex items-center gap-1 mt-0.5">\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                                 <span>\cf0 \strokec5 $\{actionIcon\}\cf9 \strokec9 </span> \cf0 \strokec5 $\{formatNumber(displayCost)\}\cf9 \strokec9  skis\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                             </div>\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                         </div>\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                     </div>\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                     <div class="text-2xl font-title \cf0 \strokec5 $\{isBuyMode ? \cf9 \strokec9 'text-blue-300'\cf0 \strokec5  : \cf9 \strokec9 'text-red-300'\cf0 \strokec5 \}\cf9 \strokec9  w-10 text-right pr-2">\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                         \cf0 \strokec5 $\{b.count\}\cb1 \
-\cf9 \cb3 \strokec9                     </div>\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                 `\cf0 \strokec5 ;\cb1 \
-\cb3                 shopContainer.appendChild(btn);\cb1 \
-\cb3             \});\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  renderUpgrades() \{\cb1 \
-\cb3             upgradesContainer.innerHTML = \cf9 \strokec9 ''\cf0 \strokec5 ;\cb1 \
-\cb3             \cf8 \strokec8 let\cf0 \strokec5  displayed = \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
-\cb3             \cb1 \
-\cb3             upgrades.forEach((u, index) => \{\cb1 \
-\cb3                 \cf8 \strokec8 if\cf0 \strokec5  (u.owned || !u.unlocked) \cf8 \strokec8 return\cf0 \strokec5 ;\cb1 \
-\cb3                 displayed++;\cb1 \
-\
-\cb3                 \cf8 \strokec8 const\cf0 \strokec5  btn = document.createElement(\cf9 \strokec9 'button'\cf0 \strokec5 );\cb1 \
-\cb3                 btn.className = \cf9 \strokec9 `upgrade-btn relative flex items-center justify-center w-12 h-12 rounded-lg border-2 transition-all duration-200 group\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                                \cf0 \strokec5 $\{gameState.skis >= u.cost ? \cf9 \strokec9 'bg-yellow-50 border-yellow-400 hover:bg-yellow-200'\cf0 \strokec5  : \cf9 \strokec9 'bg-slate-100 border-slate-300'\cf0 \strokec5 \}\cf9 \strokec9 `\cf0 \strokec5 ;\cb1 \
-\cb3                 btn.dataset.cost = u.cost;\cb1 \
-\cb3                 btn.onclick = () => buyUpgrade(index);\cb1 \
-\
-\cb3                 btn.innerHTML = \cf9 \strokec9 `\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                     <div class="text-2xl">\cf0 \strokec5 $\{u.icon\}\cf9 \strokec9 </div>\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                     <!-- Infobulle fa\'e7on Cookie Clicker -->\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                     <div class="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-2 w-48 p-3 bg-slate-800 text-white text-xs rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all z-20 pointer-events-none shadow-xl border border-slate-600 text-center">\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                         <div class="font-bold text-sm text-yellow-300 mb-1">\cf0 \strokec5 $\{u.name\}\cf9 \strokec9 </div>\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                         <div class="mb-2 italic text-slate-300">\cf0 \strokec5 $\{u.desc\}\cf9 \strokec9 </div>\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                         <div class="font-semibold \cf0 \strokec5 $\{gameState.skis >= u.cost ? \cf9 \strokec9 'text-green-400'\cf0 \strokec5  : \cf9 \strokec9 'text-red-400'\cf0 \strokec5 \}\cf9 \strokec9  border-t border-slate-600 pt-1">\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                             \uc0\u9975 \u65039  \cf0 \strokec5 $\{formatNumber(u.cost)\}\cf9 \strokec9  skis\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                         </div>\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                     </div>\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                 `\cf0 \strokec5 ;\cb1 \
-\cb3                 upgradesContainer.appendChild(btn);\cb1 \
-\cb3             \});\cb1 \
-\
-\cb3             \cf8 \strokec8 if\cf0 \strokec5  (displayed === \cf11 \strokec11 0\cf0 \strokec5 ) \{\cb1 \
-\cb3                 upgradesContainer.innerHTML = \cf9 \strokec9 '<div class="w-full text-center text-slate-400 text-sm italic py-2">Aucune am\'e9lioration disponible pour le moment.</div>'\cf0 \strokec5 ;\cb1 \
-\cb3             \}\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf12 \strokec12 /* --- BOUCLE DE JEU --- */\cf0 \cb1 \strokec5 \
-\cb3         \cf8 \strokec8 let\cf0 \strokec5  lastTime = performance.now();\cb1 \
-\cb3         \cf8 \strokec8 let\cf0 \strokec5  badgeCheckTimer = \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
-\cb3         \cb1 \
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  gameLoop(currentTime) \{\cb1 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  deltaTime = currentTime - lastTime;\cb1 \
-\cb3             lastTime = currentTime;\cb1 \
-\
-\cb3             \cf12 \strokec12 // --- Gestion des Buffs et Timer Dor\'e9 ---\cf0 \cb1 \strokec5 \
-\cb3             \cf8 \strokec8 if\cf0 \strokec5  (gameState.activeBuff) \{\cb1 \
-\cb3                 gameState.buffTimeLeft -= deltaTime / \cf11 \strokec11 1000\cf0 \strokec5 ;\cb1 \
-\cb3                 buffTimer.innerText = \cf13 \strokec13 Math\cf0 \strokec5 .ceil(gameState.buffTimeLeft);\cb1 \
-\cb3                 \cf8 \strokec8 if\cf0 \strokec5  (gameState.buffTimeLeft <= \cf11 \strokec11 0\cf0 \strokec5 ) \{\cb1 \
-\cb3                     gameState.activeBuff = \cf8 \strokec8 null\cf0 \strokec5 ;\cb1 \
-\cb3                     gameState.buffClickMultiplier = \cf11 \strokec11 1\cf0 \strokec5 ;\cb1 \
-\cb3                     gameState.buffPPSMultiplier = \cf11 \strokec11 1\cf0 \strokec5 ;\cb1 \
-\cb3                     buffDisplay.classList.add(\cf9 \strokec9 'hidden'\cf0 \strokec5 );\cb1 \
-\cb3                 \}\cb1 \
-\cb3             \}\cb1 \
-\
-\cb3             \cf8 \strokec8 if\cf0 \strokec5  (!goldenSkiActive) \{\cb1 \
-\cb3                 goldenSkiTimer -= deltaTime / \cf11 \strokec11 1000\cf0 \strokec5 ;\cb1 \
-\cb3                 \cf8 \strokec8 if\cf0 \strokec5  (goldenSkiTimer <= \cf11 \strokec11 0\cf0 \strokec5 ) \{\cb1 \
-\cb3                     spawnGoldenSki();\cb1 \
-\cb3                 \}\cb1 \
-\cb3             \}\cb1 \
-\cb3             \cf12 \strokec12 // ----------------------------------------\cf0 \cb1 \strokec5 \
-\
-\cb3             \cf12 \strokec12 // Ajout des skis par seconde bas\'e9 sur le temps \'e9coul\'e9 (en millisecondes)\cf0 \cb1 \strokec5 \
-\cb3             \cf8 \strokec8 if\cf0 \strokec5  (gameState.skisPerSecond > \cf11 \strokec11 0\cf0 \strokec5 ) \{\cb1 \
-\cb3                 \cf8 \strokec8 const\cf0 \strokec5  actualPPS = gameState.skisPerSecond * gameState.buffPPSMultiplier;\cb1 \
-\cb3                 \cf8 \strokec8 const\cf0 \strokec5  skisToAdd = actualPPS * (deltaTime / \cf11 \strokec11 1000\cf0 \strokec5 );\cb1 \
-\cb3                 gameState.skis += skisToAdd;\cb1 \
-\cb3                 gameState.totalSkis += skisToAdd;\cb1 \
-\cb3             \}\cb1 \
-\
-\cb3             \cf12 \strokec12 // V\'e9rification des badges toutes les ~1 secondes pour ne pas ralentir le jeu\cf0 \cb1 \strokec5 \
-\cb3             badgeCheckTimer += deltaTime;\cb1 \
-\cb3             \cf8 \strokec8 if\cf0 \strokec5 (badgeCheckTimer > \cf11 \strokec11 1000\cf0 \strokec5 ) \{\cb1 \
-\cb3                 checkBadges();\cb1 \
-\cb3                 checkUpgrades(); \cf12 \strokec12 // V\'e9rifie aussi les am\'e9liorations\cf0 \cb1 \strokec5 \
-\cb3                 badgeCheckTimer = \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
-\cb3             \}\cb1 \
-\
-\cb3             \cf12 \strokec12 // Sauvegarde automatique toutes les 5 secondes (silencieuse)\cf0 \cb1 \strokec5 \
-\cb3             \cf8 \strokec8 if\cf0 \strokec5  (\cf13 \strokec13 Date\cf0 \strokec5 .now() - gameState.lastSave > \cf11 \strokec11 5000\cf0 \strokec5 ) \{\cb1 \
-\cb3                 saveGame(\cf8 \strokec8 true\cf0 \strokec5 );\cb1 \
-\cb3             \}\cb1 \
-\
-\cb3             \cf12 \strokec12 // Mise \'e0 jour de l'affichage limit\'e9e \'e0 10 images par seconde pour l'interface lourde, \cf0 \cb1 \strokec5 \
-\cb3             \cf12 \strokec12 // mais le score visuel peut \'eatre fluide.\cf0 \cb1 \strokec5 \
-\cb3             scoreDisplay.innerText = formatNumber(\cf13 \strokec13 Math\cf0 \strokec5 .floor(gameState.skis));\cb1 \
-\cb3             updateUI();\cb1 \
-\
-\cb3             requestAnimationFrame(gameLoop);\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf12 \strokec12 /* --- SAUVEGARDE ET CHARGEMENT --- */\cf0 \cb1 \strokec5 \
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  saveGame(silent = \cf8 \strokec8 false\cf0 \strokec5 ) \{\cb1 \
-\cb3             gameState.lastSave = \cf13 \strokec13 Date\cf0 \strokec5 .now();\cb1 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  saveData = \{\cb1 \
-\cb3                 state: gameState,\cb1 \
-\cb3                 buildings: buildings.map(b => b.count),\cb1 \
-\cb3                 upgrades: upgrades.map(u => (\{ owned: u.owned, unlocked: u.unlocked \})),\cb1 \
-\cb3                 badges: badges.map(b => (\{ earned: b.earned, progress: b.progress || \cf11 \strokec11 0\cf0 \strokec5  \}))\cb1 \
-\cb3             \};\cb1 \
-\cb3             localStorage.setItem(\cf9 \strokec9 'skiClickerSave'\cf0 \strokec5 , \cf13 \strokec13 JSON\cf0 \strokec5 .stringify(saveData));\cb1 \
-\cb3             \cb1 \
-\cb3             \cf12 \strokec12 // Notification visuelle (seulement si ce n'est pas une sauvegarde silencieuse)\cf0 \cb1 \strokec5 \
-\cb3             \cf8 \strokec8 if\cf0 \strokec5  (!silent) \{\cb1 \
-\cb3                 saveNotification.classList.remove(\cf9 \strokec9 'opacity-0'\cf0 \strokec5 );\cb1 \
-\cb3                 setTimeout(() => \{\cb1 \
-\cb3                     saveNotification.classList.add(\cf9 \strokec9 'opacity-0'\cf0 \strokec5 );\cb1 \
-\cb3                 \}, \cf11 \strokec11 2000\cf0 \strokec5 );\cb1 \
-\cb3             \}\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  loadGame() \{\cb1 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  savedData = localStorage.getItem(\cf9 \strokec9 'skiClickerSave'\cf0 \strokec5 );\cb1 \
-\cb3             \cf8 \strokec8 if\cf0 \strokec5  (savedData) \{\cb1 \
-\cb3                 \cf8 \strokec8 try\cf0 \strokec5  \{\cb1 \
-\cb3                     \cf8 \strokec8 const\cf0 \strokec5  parsed = \cf13 \strokec13 JSON\cf0 \strokec5 .parse(savedData);\cb1 \
-\cb3                     \cf13 \strokec13 Object\cf0 \strokec5 .assign(gameState, parsed.state);\cb1 \
-\cb3                     \cb1 \
-\cb3                     \cf12 \strokec12 // R\'e9initialiser les buffs actifs au chargement pour \'e9viter les abus de sauvegarde\cf0 \cb1 \strokec5 \
-\cb3                     gameState.activeBuff = \cf8 \strokec8 null\cf0 \strokec5 ;\cb1 \
-\cb3                     gameState.buffTimeLeft = \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
-\cb3                     gameState.buffClickMultiplier = \cf11 \strokec11 1\cf0 \strokec5 ;\cb1 \
-\cb3                     gameState.buffPPSMultiplier = \cf11 \strokec11 1\cf0 \strokec5 ;\cb1 \
-\cb3                     \cb1 \
-\cb3                     \cf8 \strokec8 if\cf0 \strokec5  (parsed.buildings) \{\cb1 \
-\cb3                         parsed.buildings.forEach((count, i) => \{\cb1 \
-\cb3                             \cf8 \strokec8 if\cf0 \strokec5 (buildings[i]) buildings[i].count = count;\cb1 \
-\cb3                         \});\cb1 \
-\cb3                     \}\cb1 \
-\cb3                     \cf8 \strokec8 if\cf0 \strokec5  (parsed.upgrades) \{\cb1 \
-\cb3                         parsed.upgrades.forEach((uData, i) => \{\cb1 \
-\cb3                             \cf8 \strokec8 if\cf0 \strokec5 (upgrades[i]) \{\cb1 \
-\cb3                                 \cf12 \strokec12 // R\'e9trocompatibilit\'e9 avec l'ancienne sauvegarde (qui \'e9tait juste des booleans)\cf0 \cb1 \strokec5 \
-\cb3                                 \cf8 \strokec8 if\cf0 \strokec5  (\cf8 \strokec8 typeof\cf0 \strokec5  uData === \cf9 \strokec9 'boolean'\cf0 \strokec5 ) \{\cb1 \
-\cb3                                     upgrades[i].owned = uData;\cb1 \
-\cb3                                     \cf8 \strokec8 if\cf0 \strokec5 (uData) upgrades[i].unlocked = \cf8 \strokec8 true\cf0 \strokec5 ;\cb1 \
-\cb3                                 \} \cf8 \strokec8 else\cf0 \strokec5  \{\cb1 \
-\cb3                                     upgrades[i].owned = uData.owned;\cb1 \
-\cb3                                     upgrades[i].unlocked = uData.unlocked;\cb1 \
-\cb3                                 \}\cb1 \
-\cb3                             \}\cb1 \
-\cb3                         \});\cb1 \
-\cb3                     \}\cb1 \
-\cb3                     \cf8 \strokec8 if\cf0 \strokec5  (parsed.badges) \{\cb1 \
-\cb3                         parsed.badges.forEach((bdgData, i) => \{\cb1 \
-\cb3                             \cf8 \strokec8 if\cf0 \strokec5 (badges[i]) \{\cb1 \
-\cb3                                 badges[i].earned = bdgData.earned;\cb1 \
-\cb3                                 badges[i].progress = bdgData.progress || \cf11 \strokec11 0\cf0 \strokec5 ;\cb1 \
-\cb3                             \}\cb1 \
-\cb3                         \});\cb1 \
-\cb3                     \}\cb1 \
-\cb3                     \cb1 \
-\cb3                     \cf12 \strokec12 // Calcul r\'e9troactif hors-ligne (limit\'e9 \'e0 24h)\cf0 \cb1 \strokec5 \
-\cb3                     \cf8 \strokec8 const\cf0 \strokec5  timeOffline = (\cf13 \strokec13 Date\cf0 \strokec5 .now() - gameState.lastSave) / \cf11 \strokec11 1000\cf0 \strokec5 ;\cb1 \
-\cb3                     \cf8 \strokec8 if\cf0 \strokec5  (timeOffline > \cf11 \strokec11 60\cf0 \strokec5 ) \{\cb1 \
-\cb3                         calculatePPS();\cb1 \
-\cb3                         \cf8 \strokec8 const\cf0 \strokec5  cappedTime = \cf13 \strokec13 Math\cf0 \strokec5 .min(timeOffline, \cf11 \strokec11 86400\cf0 \strokec5 ); \cf12 \strokec12 // Max 24h\cf0 \cb1 \strokec5 \
-\cb3                         \cf8 \strokec8 const\cf0 \strokec5  offlineGains = cappedTime * gameState.skisPerSecond;\cb1 \
-\cb3                         \cf8 \strokec8 if\cf0 \strokec5  (offlineGains > \cf11 \strokec11 0\cf0 \strokec5 ) \{\cb1 \
-\cb3                             gameState.skis += offlineGains;\cb1 \
-\cb3                             gameState.totalSkis += offlineGains;\cb1 \
-\cb3                             setTimeout(() => \{\cb1 \
-\cb3                                 \cf12 \strokec12 // Petit message personnalis\'e9 via le dom sans alert()\cf0 \cb1 \strokec5 \
-\cb3                                 \cf8 \strokec8 const\cf0 \strokec5  div = document.createElement(\cf9 \strokec9 'div'\cf0 \strokec5 );\cb1 \
-\cb3                                 div.className = \cf9 \strokec9 "fixed top-4 left-1/2 transform -translate-x-1/2 bg-blue-100 border-2 border-blue-400 text-blue-800 px-6 py-4 rounded-xl shadow-2xl z-50 flex flex-col items-center font-bold text-center"\cf0 \strokec5 ;\cb1 \
-\cb3                                 div.innerHTML = \cf9 \strokec9 `\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                                     <span class="text-2xl mb-2">\uc0\u10052 \u65039  Bon retour ! \u10052 \u65039 </span>\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                                     <span>Pendant votre absence, vos \'e9quipes ont r\'e9colt\'e9 :</span>\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                                     <span class="text-3xl text-blue-600 my-2">\cf0 \strokec5 $\{formatNumber(offlineGains)\}\cf9 \strokec9  skis</span>\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                                     <button class="mt-2 bg-blue-600 text-white px-4 py-1 rounded-lg hover:bg-blue-700" onclick="this.parentElement.remove()">G\'e9nial !</button>\cf0 \cb1 \strokec5 \
-\cf9 \cb3 \strokec9                                 `\cf0 \strokec5 ;\cb1 \
-\cb3                                 document.body.appendChild(div);\cb1 \
-\cb3                             \}, \cf11 \strokec11 500\cf0 \strokec5 );\cb1 \
-\cb3                         \}\cb1 \
-\cb3                     \}\cb1 \
-\cb3                 \} \cf8 \strokec8 catch\cf0 \strokec5  (e) \{\cb1 \
-\cb3                     console.error(\cf9 \strokec9 "Erreur de chargement"\cf0 \strokec5 , e);\cb1 \
-\cb3                 \}\cb1 \
-\cb3             \}\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf12 \strokec12 /* --- EFFET NEIGE CSS/JS --- */\cf0 \cb1 \strokec5 \
-\cb3         \cf8 \strokec8 function\cf0 \strokec5  createSnow() \{\cb1 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  container = document.getElementById(\cf9 \strokec9 'snow-container'\cf0 \strokec5 );\cb1 \
-\cb3             \cf8 \strokec8 const\cf0 \strokec5  flakeCount = \cf11 \strokec11 30\cf0 \strokec5 ; \cf12 \strokec12 // Pas trop pour ne pas ralentir le jeu\cf0 \cb1 \strokec5 \
-\cb3             \cb1 \
-\cb3             \cf8 \strokec8 for\cf0 \strokec5  (\cf8 \strokec8 let\cf0 \strokec5  i = \cf11 \strokec11 0\cf0 \strokec5 ; i < flakeCount; i++) \{\cb1 \
-\cb3                 \cf8 \strokec8 const\cf0 \strokec5  flake = document.createElement(\cf9 \strokec9 'div'\cf0 \strokec5 );\cb1 \
-\cb3                 flake.className = \cf9 \strokec9 'snowflake'\cf0 \strokec5 ;\cb1 \
-\cb3                 flake.innerHTML = \cf9 \strokec9 '\uc0\u10052 '\cf0 \strokec5 ;\cb1 \
-\cb3                 \cb1 \
-\cb3                 \cf12 \strokec12 // Position al\'e9atoire, taille al\'e9atoire, dur\'e9e al\'e9atoire\cf0 \cb1 \strokec5 \
-\cb3                 flake.style.left = \cf9 \strokec9 `\cf0 \strokec5 $\{\cf13 \strokec13 Math\cf0 \strokec5 .random() * \cf11 \strokec11 100\cf0 \strokec5 \}\cf9 \strokec9 vw`\cf0 \strokec5 ;\cb1 \
-\cb3                 flake.style.opacity = \cf13 \strokec13 Math\cf0 \strokec5 .random() * \cf11 \strokec11 0.5\cf0 \strokec5  + \cf11 \strokec11 0.3\cf0 \strokec5 ;\cb1 \
-\cb3                 flake.style.fontSize = \cf9 \strokec9 `\cf0 \strokec5 $\{\cf13 \strokec13 Math\cf0 \strokec5 .random() * \cf11 \strokec11 10\cf0 \strokec5  + \cf11 \strokec11 10\cf0 \strokec5 \}\cf9 \strokec9 px`\cf0 \strokec5 ;\cb1 \
-\cb3                 flake.style.animationDuration = \cf9 \strokec9 `\cf0 \strokec5 $\{\cf13 \strokec13 Math\cf0 \strokec5 .random() * \cf11 \strokec11 10\cf0 \strokec5  + \cf11 \strokec11 5\cf0 \strokec5 \}\cf9 \strokec9 s`\cf0 \strokec5 ;\cb1 \
-\cb3                 flake.style.animationDelay = \cf9 \strokec9 `\cf0 \strokec5 $\{\cf13 \strokec13 Math\cf0 \strokec5 .random() * \cf11 \strokec11 5\cf0 \strokec5 \}\cf9 \strokec9 s`\cf0 \strokec5 ;\cb1 \
-\cb3                 \cb1 \
-\cb3                 container.appendChild(flake);\cb1 \
-\cb3             \}\cb1 \
-\cb3         \}\cb1 \
-\
-\cb3         \cf12 \strokec12 /* --- INITIALISATION --- */\cf0 \cb1 \strokec5 \
-\cb3         window.onload = () => \{\cb1 \
-\cb3             loadGame();\cb1 \
-\cb3             checkUpgrades(); \cf12 \strokec12 // V\'e9rification initiale des am\'e9liorations au chargement\cf0 \cb1 \strokec5 \
-\cb3             calculatePPS();\cb1 \
-\cb3             calculateClickPower();\cb1 \
-\cb3             renderShop();\cb1 \
-\cb3             renderUpgrades();\cb1 \
-\cb3             renderBadges();\cb1 \
-\cb3             updateUI();\cb1 \
-\cb3             createSnow();\cb1 \
-\cb3             \cb1 \
-\cb3             \cf12 \strokec12 // D\'e9marrage de la boucle principale\cf0 \cb1 \strokec5 \
-\cb3             requestAnimationFrame(gameLoop);\cb1 \
-\cb3         \};\cb1 \
-\
-\cb3         \cf12 \strokec12 // Sauvegarde imm\'e9diate quand on ferme l'onglet ou qu'on quitte la page\cf0 \cb1 \strokec5 \
-\cb3         window.addEventListener(\cf9 \strokec9 'beforeunload'\cf0 \strokec5 , () => saveGame(\cf8 \strokec8 true\cf0 \strokec5 ));\cb1 \
-\cb3         \cb1 \
-\cb3         \cf12 \strokec12 // Sauvegarde imm\'e9diate quand on change d'onglet (tr\'e8s utile sur t\'e9l\'e9phone)\cf0 \cb1 \strokec5 \
-\cb3         document.addEventListener(\cf9 \strokec9 'visibilitychange'\cf0 \strokec5 , () => \{\cb1 \
-\cb3             \cf8 \strokec8 if\cf0 \strokec5  (document.visibilityState === \cf9 \strokec9 'hidden'\cf0 \strokec5 ) saveGame(\cf8 \strokec8 true\cf0 \strokec5 );\cb1 \
-\cb3         \});\cb1 \
-\
-\cb3         \cf12 \strokec12 // Emp\'eacher le menu contextuel sur le ski (clic droit)\cf0 \cb1 \strokec5 \
-\cb3         mainSki.addEventListener(\cf9 \strokec9 'contextmenu'\cf0 \strokec5 , e => e.preventDefault());\cb1 \
-\
-\cb3     \cf6 \strokec6 </\cf7 \strokec7 script\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cf6 \cb3 \strokec6 </\cf7 \strokec7 body\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-\cf6 \cb3 \strokec6 </\cf7 \strokec7 html\cf6 \strokec6 >\cf0 \cb1 \strokec5 \
-}
+        h1, h2, h3, .font-title {
+            font-family: 'Fredoka One', cursive;
+        }
+
+        /* Effet de neige en arrière-plan */
+        .snowflake {
+            position: absolute;
+            top: -10px;
+            color: white;
+            font-size: 1.5em;
+            opacity: 0.8;
+            pointer-events: none;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            0% { transform: translateY(0) rotate(0deg); }
+            100% { transform: translateY(100vh) rotate(360deg); }
+        }
+
+        /* Animation du ski principal */
+        .ski-btn {
+            transition: transform 0.05s ease-in-out;
+            filter: drop-shadow(0 10px 15px rgba(0,0,0,0.2));
+            cursor: pointer;
+        }
+        .ski-btn:active {
+            transform: scale(0.95);
+        }
+
+        /* Animation des textes flottants (+1) */
+        .floating-text {
+            position: absolute;
+            color: #2563eb; /* blue-600 */
+            font-weight: bold;
+            font-size: 1.5rem;
+            pointer-events: none;
+            animation: floatUp 1s ease-out forwards;
+            text-shadow: 1px 1px 0 #fff, -1px -1px 0 #fff, 1px -1px 0 #fff, -1px 1px 0 #fff;
+        }
+
+        @keyframes floatUp {
+            0% { opacity: 1; transform: translateY(0) scale(1); }
+            100% { opacity: 0; transform: translateY(-50px) scale(1.2); }
+        }
+
+        /* Scrollbar personnalisée pour le magasin */
+        ::-webkit-scrollbar {
+            width: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: rgba(255, 255, 255, 0.5); 
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #60a5fa; 
+            border-radius: 10px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #3b82f6; 
+        }
+
+        .shop-item:disabled {
+            opacity: 0.5;
+            cursor: not-allowed;
+            filter: grayscale(100%);
+        }
+        
+        #game-container {
+            max-height: 100vh;
+            overflow: hidden;
+        }
+
+        /* Nouveaux styles pour les Skis Dorés et Badges */
+        .golden-ski {
+            position: fixed;
+            font-size: 4rem;
+            cursor: pointer;
+            z-index: 50;
+            filter: drop-shadow(0 0 20px #fbbf24);
+            animation: pulseGlow 1.5s infinite alternate, floatUp 3s ease-in-out infinite alternate;
+            transition: transform 0.2s;
+        }
+        .golden-ski:hover { transform: scale(1.1); }
+        
+        @keyframes pulseGlow {
+            0% { filter: drop-shadow(0 0 10px #fbbf24); transform: scale(1); }
+            100% { filter: drop-shadow(0 0 30px #f59e0b); transform: scale(1.05); }
+        }
+
+        .badge {
+            position: relative;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            width: 3rem;
+            height: 3rem;
+            background: #e2e8f0;
+            border-radius: 9999px;
+            font-size: 1.5rem;
+            cursor: help;
+            filter: grayscale(100%);
+            opacity: 0.5;
+            transition: all 0.3s;
+        }
+        .badge.unlocked {
+            background: linear-gradient(135deg, #fef08a 0%, #eab308 100%);
+            filter: grayscale(0%);
+            opacity: 1;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+        }
+        .badge .tooltip {
+            visibility: hidden;
+            position: absolute;
+            bottom: 120%;
+            left: 50%;
+            transform: translateX(-50%);
+            background: #1e293b;
+            color: white;
+            padding: 0.5rem;
+            border-radius: 0.5rem;
+            font-size: 0.75rem;
+            white-space: nowrap;
+            opacity: 0;
+            transition: opacity 0.2s;
+            z-index: 20;
+            pointer-events: none;
+        }
+        .badge:hover .tooltip {
+            visibility: visible;
+            opacity: 1;
+        }
+    </style>
+</head>
+<body class="text-slate-800">
+
+    <!-- Neige générée en JS -->
+    <div id="snow-container" class="fixed inset-0 pointer-events-none z-0"></div>
+
+    <div id="game-container" class="relative z-10 flex flex-col md:flex-row h-screen">
+        
+        <!-- Zone de clic (Gauche) -->
+        <div class="w-full md:w-1/2 lg:w-3/5 p-8 flex flex-col items-center justify-center border-b-4 md:border-b-0 md:border-r-4 border-white/40 bg-white/20 backdrop-blur-sm shadow-xl">
+            
+            <h1 class="text-5xl md:text-6xl text-blue-800 mb-2 font-title drop-shadow-md text-center">Ski Clicker</h1>
+            
+            <div class="bg-white/60 rounded-3xl p-6 mb-8 w-full max-w-md text-center shadow-lg border-2 border-white">
+                <p class="text-xl text-slate-600 font-bold mb-1">Vos Skis</p>
+                <div id="score-display" class="text-5xl font-title text-blue-600 mb-2">0</div>
+                <div class="text-md text-slate-500 font-bold bg-blue-100/50 inline-block px-4 py-1 rounded-full border border-blue-200">
+                    <span id="pps-display">0</span> skis par seconde
+                </div>
+                
+                <!-- Affichage des Buffs Actifs -->
+                <div id="buff-display" class="hidden mt-4 text-sm font-bold bg-yellow-100/90 text-yellow-800 px-4 py-2 rounded-xl border-2 border-yellow-400 shadow-md animate-pulse">
+                    ✨ Bonus Actif: <span id="buff-name">Folie</span> (<span id="buff-timer">0</span>s) ✨
+                </div>
+            </div>
+
+            <div class="relative flex-grow flex items-center justify-center w-full" id="click-zone">
+                <!-- Le gros Ski ! -->
+                <div id="main-ski" class="ski-btn text-[120px] md:text-[180px] lg:text-[200px] leading-none select-none" draggable="false">
+                    🎿
+                </div>
+            </div>
+            
+        </div>
+
+        <!-- Magasin (Droite) -->
+        <div class="w-full md:w-1/2 lg:w-2/5 p-4 md:p-6 bg-white/80 backdrop-blur-md overflow-y-auto h-full shadow-2xl flex flex-col">
+            <h2 class="text-3xl font-title text-blue-800 mb-6 text-center border-b-2 border-blue-200 pb-2">Boutique & Améliorations</h2>
+            
+            <!-- Améliorations de clics -->
+            <div class="mb-6">
+                <h3 class="text-xl font-title text-slate-700 mb-3 flex items-center gap-2">
+                    <span>✨</span> Améliorations
+                </h3>
+                <div id="upgrades-container" class="flex flex-wrap gap-2 min-h-[60px] p-3 bg-slate-50/50 rounded-xl border border-slate-200">
+                    <!-- Généré par JS -->
+                </div>
+            </div>
+
+            <!-- Bâtiments / Autoclickers -->
+            <div class="flex-grow">
+                <h3 class="text-xl font-title text-slate-700 mb-3 flex items-center gap-2">
+                    <span>⚙️</span> Équipements (Auto-skis)
+                </h3>
+                
+                <!-- NOUVEAU : Panneau de contrôle Achat/Vente -->
+                <div class="flex flex-col gap-2 mb-4 bg-slate-100/80 p-2 rounded-xl border border-slate-200 text-sm font-bold shadow-inner">
+                    <div class="flex justify-between items-center">
+                        <div class="flex gap-1 bg-white p-1 rounded-lg shadow-sm border border-slate-200">
+                            <button id="mode-buy" class="px-3 py-1 rounded-md bg-blue-500 text-white shadow transition-colors" onclick="setMode(true)">Acheter</button>
+                            <button id="mode-sell" class="px-3 py-1 rounded-md text-slate-500 hover:bg-slate-100 transition-colors" onclick="setMode(false)">Vendre</button>
+                        </div>
+                        <div class="flex gap-1 bg-white p-1 rounded-lg shadow-sm border border-slate-200">
+                            <button id="mult-1" class="mult-btn px-2 py-1 rounded-md bg-blue-500 text-white shadow transition-colors" onclick="setMultiplier(1)">x1</button>
+                            <button id="mult-10" class="mult-btn px-2 py-1 rounded-md text-slate-500 hover:bg-slate-100 transition-colors" onclick="setMultiplier(10)">x10</button>
+                            <button id="mult-100" class="mult-btn px-2 py-1 rounded-md text-slate-500 hover:bg-slate-100 transition-colors" onclick="setMultiplier(100)">x100</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="shop-container" class="space-y-3 pb-8">
+                    <!-- Généré par JS -->
+                </div>
+            </div>
+            
+            <!-- Section des Badges -->
+            <div class="mt-2 pt-6 border-t-2 border-blue-200 pb-8">
+                <h3 class="text-xl font-title text-slate-700 mb-4 flex items-center gap-2">
+                    <span>🏆</span> Badges
+                </h3>
+                <div id="badges-container" class="flex flex-wrap gap-3">
+                    <!-- Généré par JS -->
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Notification de sauvegarde -->
+    <div id="save-notification" class="fixed bottom-4 left-1/2 transform -translate-x-1/2 bg-blue-800 text-white px-6 py-2 rounded-full shadow-xl opacity-0 transition-opacity duration-300 font-bold z-50 pointer-events-none">
+        Jeu sauvegardé !
+    </div>
+
+    <script>
+        /* --- CONFIGURATION DU JEU --- */
+        const gameState = {
+            skis: 0,
+            totalSkis: 0,
+            skisPerSecond: 0,
+            clickPower: 1,
+            lastSave: Date.now(),
+            activeBuff: null,
+            buffTimeLeft: 0,
+            buffClickMultiplier: 1,
+            buffPPSMultiplier: 1
+        };
+
+        const badges = [
+            { id: 'bdg1', name: "Première Neige", reqTotal: 100, icon: "❄️", desc: "Obtenir 100 skis au total.", earned: false },
+            { id: 'bdg2', name: "Skieur Pro", reqTotal: 10000, icon: "⛷️", desc: "Obtenir 10,000 skis au total.", earned: false },
+            { id: 'bdg3', name: "Avalanche", reqTotal: 1000000, icon: "🏔️", desc: "Obtenir 1 Million de skis.", earned: false },
+            { id: 'bdg4', name: "Clic Frénétique", reqClicks: 500, icon: "🖱️", desc: "Cliquer 500 fois sur le ski.", earned: false, progress: 0 },
+            { id: 'bdg5', name: "Chasseur d'Or", reqGolden: 1, icon: "🌟", desc: "Cliquer sur un Ski Doré.", earned: false, progress: 0 }
+        ];
+
+        // Le premier ski doré apparaît aléatoirement entre 2 et 5 minutes au début pour l'engouement, puis entre 5 et 10 min.
+        let goldenSkiTimer = Math.random() * 180 + 120; 
+        let goldenSkiActive = false;
+        
+        // Variables pour le mode d'achat/vente
+        let isBuyMode = true; 
+        let buyMultiplier = 1;
+
+        const buildings = [
+            { id: 'b1', name: "Novice", icon: "⛄", baseCost: 15, pps: 1, count: 0, desc: "Fait du chasse-neige lentement." },
+            { id: 'b2', name: "Téléski", icon: "🚠", baseCost: 100, pps: 5, count: 0, desc: "Tire un skieur en haut de la pente." },
+            { id: 'b3', name: "Moniteur", icon: "⛷️", baseCost: 1100, pps: 20, count: 0, desc: "Enseigne aux autres comment skier." },
+            { id: 'b4', name: "Télésiège", icon: "🚡", baseCost: 12000, pps: 100, count: 0, desc: "Amène beaucoup de monde en haut." },
+            { id: 'b5', name: "Dameuse", icon: "🚜", baseCost: 130000, pps: 600, count: 0, desc: "Prépare la piste parfaite." },
+            { id: 'b6', name: "Station de Ski", icon: "🏨", baseCost: 1400000, pps: 5000, count: 0, desc: "Attire des milliers de skieurs." }
+        ];
+
+        const upgrades = [
+            // Améliorations de clics
+            { id: 'u1', type: 'click', name: "Fartage Basique", icon: "🕯️", cost: 100, powerBonus: 1, reqSkis: 50, unlocked: false, owned: false, desc: "+1 par clic" },
+            { id: 'u2', type: 'click', name: "Bâtons Aérodynamiques", icon: "🦯", cost: 500, powerBonus: 3, reqSkis: 250, unlocked: false, owned: false, desc: "+3 par clic" },
+            { id: 'u3', type: 'click', name: "Skis Profilés", icon: "🎿", cost: 2500, powerBonus: 10, reqSkis: 1000, unlocked: false, owned: false, desc: "+10 par clic" },
+            { id: 'u4', type: 'click', name: "Combinaison Pro", icon: "🎽", cost: 10000, powerMultiplier: 2, reqSkis: 5000, unlocked: false, owned: false, desc: "Puissance de clic x2" },
+            
+            // Améliorations de Bâtiments (Novices)
+            { id: 'ub1_1', type: 'building', bId: 'b1', name: "Gants Chauds", icon: "🧤", cost: 150, mult: 2, reqBId: 'b1', reqBCount: 1, unlocked: false, owned: false, desc: "Les Novices produisent 2x plus." },
+            { id: 'ub1_2', type: 'building', bId: 'b1', name: "Casque Profilé", icon: "🪖", cost: 1500, mult: 2, reqBId: 'b1', reqBCount: 10, unlocked: false, owned: false, desc: "Les Novices produisent 2x plus." },
+            
+            // Améliorations de Bâtiments (Téléskis)
+            { id: 'ub2_1', type: 'building', bId: 'b2', name: "Câble Renforcé", icon: "🔗", cost: 1000, mult: 2, reqBId: 'b2', reqBCount: 1, unlocked: false, owned: false, desc: "Les Téléskis produisent 2x plus." },
+            
+            // Améliorations de Bâtiments (Moniteurs)
+            { id: 'ub3_1', type: 'building', bId: 'b3', name: "Mégaphone", icon: "📣", cost: 11000, mult: 2, reqBId: 'b3', reqBCount: 1, unlocked: false, owned: false, desc: "Les Moniteurs produisent 2x plus." },
+            { id: 'ub3_2', type: 'building', bId: 'b3', name: "Piste Rouge", icon: "🔴", cost: 55000, mult: 2, reqBId: 'b3', reqBCount: 10, unlocked: false, owned: false, desc: "Les Moniteurs produisent 2x plus." },
+
+            // Améliorations Globales
+            { id: 'ug_1', type: 'global', name: "Fibre de Carbone", icon: "🧬", cost: 50000, mult: 1.1, reqSkis: 20000, unlocked: false, owned: false, desc: "Toute la production +10%." },
+            { id: 'ug_2', type: 'global', name: "Saison d'Hiver", icon: "🌨️", cost: 1000000, mult: 1.5, reqSkis: 500000, unlocked: false, owned: false, desc: "Toute la production +50% !" }
+        ];
+
+        /* --- ELEMENTS DU DOM --- */
+        const scoreDisplay = document.getElementById('score-display');
+        const ppsDisplay = document.getElementById('pps-display');
+        const mainSki = document.getElementById('main-ski');
+        const clickZone = document.getElementById('click-zone');
+        const shopContainer = document.getElementById('shop-container');
+        const upgradesContainer = document.getElementById('upgrades-container');
+        const saveNotification = document.getElementById('save-notification');
+        const buffDisplay = document.getElementById('buff-display');
+        const buffName = document.getElementById('buff-name');
+        const buffTimer = document.getElementById('buff-timer');
+        const badgesContainer = document.getElementById('badges-container');
+
+        /* --- NOUVEAUTES : BADGES ET SKI DORE --- */
+        function checkBadges() {
+            let newBadgeEarned = false;
+            badges.forEach(b => {
+                if (!b.earned) {
+                    if (b.reqTotal && gameState.totalSkis >= b.reqTotal) b.earned = true;
+                    if (b.reqClicks && b.progress >= b.reqClicks) b.earned = true;
+                    if (b.reqGolden && b.progress >= b.reqGolden) b.earned = true;
+                    
+                    if (b.earned) {
+                        newBadgeEarned = true;
+                        showNotification(`🏆 Badge Débloqué : ${b.name} ${b.icon}`);
+                    }
+                }
+            });
+            if (newBadgeEarned) renderBadges();
+        }
+
+        function showNotification(text) {
+            const notif = document.createElement('div');
+            notif.className = "fixed top-8 left-1/2 transform -translate-x-1/2 bg-yellow-400 text-yellow-900 px-6 py-3 rounded-full shadow-2xl z-[100] font-bold animate-bounce";
+            notif.innerText = text;
+            document.body.appendChild(notif);
+            setTimeout(() => notif.remove(), 4000);
+        }
+
+        function renderBadges() {
+            badgesContainer.innerHTML = '';
+            badges.forEach(b => {
+                const el = document.createElement('div');
+                el.className = `badge ${b.earned ? 'unlocked' : ''}`;
+                el.innerHTML = `${b.icon} <span class="tooltip"><b>${b.name}</b><br/>${b.desc}</span>`;
+                badgesContainer.appendChild(el);
+            });
+        }
+
+        function spawnGoldenSki() {
+            if (goldenSkiActive) return;
+            goldenSkiActive = true;
+            
+            const ski = document.createElement('div');
+            ski.className = 'golden-ski';
+            ski.innerHTML = '✨🎿✨';
+            
+            // Position aléatoire (en évitant les bords extrêmes)
+            const x = Math.random() * (window.innerWidth - 200) + 50;
+            const y = Math.random() * (window.innerHeight - 200) + 50;
+            
+            ski.style.left = `${x}px`;
+            ski.style.top = `${y}px`;
+            
+            // Disparaît après 15 secondes s'il n'est pas cliqué
+            const expireTimer = setTimeout(() => {
+                if(ski.parentElement) ski.remove();
+                goldenSkiActive = false;
+                resetGoldenTimer();
+            }, 15000);
+            
+            ski.onclick = (e) => {
+                clearTimeout(expireTimer);
+                ski.remove();
+                goldenSkiActive = false;
+                resetGoldenTimer();
+                
+                // Vérifier le succès de clic sur ski doré
+                const badge = badges.find(b => b.id === 'bdg5');
+                if(badge && !badge.earned) badge.progress++;
+                checkBadges();
+
+                triggerGoldenEffect(e.clientX, e.clientY);
+            };
+            
+            document.body.appendChild(ski);
+        }
+
+        function resetGoldenTimer() {
+            // Apparaît aléatoirement entre 5 et 10 minutes (300 à 600 secondes)
+            goldenSkiTimer = Math.random() * 300 + 300; 
+        }
+
+        function triggerGoldenEffect(x, y) {
+            const r = Math.random();
+            if (r < 0.4) {
+                // Folie de la glisse : x7 PPS pendant 60s
+                applyBuff("Folie de la Glisse (PPS x7)", 60, 1, 7);
+                createFloatingText(x, y, "Folie de la Glisse !");
+            } else if (r < 0.8) {
+                // Avalanche de skis : Gain direct (15 min de PPS)
+                // Minimum 100 skis pour le début de jeu
+                const gain = Math.max(100, gameState.skisPerSecond * 900);
+                gameState.skis += gain;
+                gameState.totalSkis += gain;
+                createFloatingText(x, y, `+${formatNumber(gain)} skis !`);
+                updateUI();
+            } else {
+                // Tempête de clics : x77 Clic pendant 15s
+                applyBuff("Tempête de Clics (Clic x77)", 15, 77, 1);
+                createFloatingText(x, y, "Tempête de Clics !");
+            }
+        }
+
+        function applyBuff(name, duration, clickMult, ppsMult) {
+            gameState.activeBuff = name;
+            gameState.buffTimeLeft = duration;
+            gameState.buffClickMultiplier = clickMult;
+            gameState.buffPPSMultiplier = ppsMult;
+            
+            buffDisplay.classList.remove('hidden');
+            buffName.innerText = name;
+        }
+
+        function checkUpgrades() {
+            let renderNeeded = false;
+            upgrades.forEach(u => {
+                if (!u.owned && !u.unlocked) {
+                    if (u.reqSkis && gameState.totalSkis >= u.reqSkis) {
+                        u.unlocked = true;
+                        renderNeeded = true;
+                    } else if (u.reqBId) {
+                        const b = buildings.find(x => x.id === u.reqBId);
+                        if (b && b.count >= u.reqBCount) {
+                            u.unlocked = true;
+                            renderNeeded = true;
+                        }
+                    }
+                }
+            });
+            if (renderNeeded) renderUpgrades();
+        }
+
+        /* --- LOGIQUE DE CALCUL --- */
+        // NOUVEAU : Calcule le prix pour l'achat de plusieurs bâtiments
+        function getCumulativeCost(building, amount) {
+            const F = 1.15;
+            const cost = building.baseCost * Math.pow(F, building.count) * ((Math.pow(F, amount) - 1) / (F - 1));
+            return Math.floor(cost);
+        }
+
+        // NOUVEAU : Calcule la valeur de revente (50% du prix d'achat initial)
+        function getSellReturn(building, amount) {
+            const actualAmount = Math.min(amount, building.count);
+            if (actualAmount === 0) return 0;
+            const F = 1.15;
+            const cost = building.baseCost * Math.pow(F, building.count - actualAmount) * ((Math.pow(F, actualAmount) - 1) / (F - 1));
+            return Math.floor(cost * 0.5);
+        }
+
+        function calculatePPS() {
+            let pps = 0;
+            let globalMult = 1;
+
+            // Multiplicateurs globaux
+            upgrades.forEach(u => {
+                if (u.owned && u.type === 'global') globalMult *= u.mult;
+            });
+
+            buildings.forEach(b => {
+                let buildingMult = 1;
+                // Multiplicateurs spécifiques au bâtiment
+                upgrades.forEach(u => {
+                    if (u.owned && u.type === 'building' && u.bId === b.id) {
+                        buildingMult *= u.mult;
+                    }
+                });
+                pps += b.pps * b.count * buildingMult;
+            });
+
+            gameState.skisPerSecond = pps * globalMult;
+            ppsDisplay.innerText = formatNumber(gameState.skisPerSecond);
+        }
+
+        function calculateClickPower() {
+            let power = 1;
+            let multiplier = 1;
+            upgrades.forEach(u => {
+                if (u.owned && u.type === 'click') {
+                    if (u.powerBonus) power += u.powerBonus;
+                    if (u.powerMultiplier) multiplier *= u.powerMultiplier;
+                }
+            });
+            gameState.clickPower = power * multiplier;
+        }
+
+        function formatNumber(num) {
+            if (num < 1000) return Math.floor(num).toString();
+            if (num < 1000000) return (num / 1000).toFixed(1) + "k";
+            if (num < 1000000000) return (num / 1000000).toFixed(2) + "M";
+            return (num / 1000000000).toFixed(2) + "Md";
+        }
+
+        /* --- INTERACTION UTILISATEUR --- */
+        mainSki.addEventListener('mousedown', (e) => {
+            if (e.button !== 0) return; // Seulement clic gauche
+            clickAction(e.clientX, e.clientY);
+        });
+
+        // Support tactile
+        mainSki.addEventListener('touchstart', (e) => {
+            e.preventDefault(); // Empêche le double fire avec mousedown
+            for (let i = 0; i < e.changedTouches.length; i++) {
+                clickAction(e.changedTouches[i].clientX, e.changedTouches[i].clientY);
+            }
+        }, {passive: false});
+
+        function clickAction(x, y) {
+            // Suivi du badge de clics
+            const clickBadge = badges.find(b => b.id === 'bdg4');
+            if(clickBadge && !clickBadge.earned) clickBadge.progress++;
+            checkBadges();
+
+            // Prendre en compte les multiplicateurs du Ski Doré
+            const actualClickPower = gameState.clickPower * gameState.buffClickMultiplier;
+            gameState.skis += actualClickPower;
+            gameState.totalSkis += actualClickPower;
+            
+            // Effet visuel du clic
+            createFloatingText(x, y, `+${formatNumber(actualClickPower)}`);
+            
+            // Un peu de rotation aléatoire pour le feedback visuel
+            const randomRotation = (Math.random() - 0.5) * 20;
+            mainSki.style.transform = `scale(0.9) rotate(${randomRotation}deg)`;
+            setTimeout(() => {
+                mainSki.style.transform = 'scale(1) rotate(0deg)';
+            }, 50);
+
+            updateUI();
+        }
+
+        function createFloatingText(x, y, text) {
+            const el = document.createElement('div');
+            el.className = 'floating-text font-title';
+            el.innerText = text;
+            
+            // Position relative à la zone de clic pour que ça marche bien partout
+            const rect = clickZone.getBoundingClientRect();
+            
+            // Si les coordonnées sont fournies (via event), on les utilise, sinon on centre
+            const posX = x ? (x - rect.left) : (rect.width / 2);
+            const posY = y ? (y - rect.top) : (rect.height / 2);
+
+            el.style.left = `${posX - 20 + (Math.random() * 40 - 20)}px`;
+            el.style.top = `${posY - 20}px`;
+
+            clickZone.appendChild(el);
+
+            // Nettoyage après animation
+            setTimeout(() => {
+                el.remove();
+            }, 1000);
+        }
+
+        /* --- GESTION DU MAGASIN ET MODES --- */
+        function setMode(buy) {
+            isBuyMode = buy;
+            document.getElementById('mode-buy').className = buy ? "px-3 py-1 rounded-md bg-blue-500 text-white shadow transition-colors" : "px-3 py-1 rounded-md text-slate-500 hover:bg-slate-100 transition-colors";
+            document.getElementById('mode-sell').className = !buy ? "px-3 py-1 rounded-md bg-red-500 text-white shadow transition-colors" : "px-3 py-1 rounded-md text-slate-500 hover:bg-slate-100 transition-colors";
+            renderShop();
+            updateUI();
+        }
+
+        function setMultiplier(mult) {
+            buyMultiplier = mult;
+            document.querySelectorAll('.mult-btn').forEach(btn => {
+                btn.className = "mult-btn px-2 py-1 rounded-md text-slate-500 hover:bg-slate-100 transition-colors";
+            });
+            const activeBtn = document.getElementById(`mult-${mult}`);
+            activeBtn.className = isBuyMode 
+                ? "mult-btn px-2 py-1 rounded-md bg-blue-500 text-white shadow transition-colors" 
+                : "mult-btn px-2 py-1 rounded-md bg-red-500 text-white shadow transition-colors";
+            renderShop();
+            updateUI();
+        }
+
+        function interactBuilding(index) {
+            const building = buildings[index];
+            
+            if (isBuyMode) {
+                const cost = getCumulativeCost(building, buyMultiplier);
+                if (gameState.skis >= cost) {
+                    gameState.skis -= cost;
+                    building.count += buyMultiplier;
+                    calculatePPS();
+                    checkUpgrades();
+                    renderShop();
+                    updateUI();
+                }
+            } else {
+                const actualAmount = Math.min(buyMultiplier, building.count);
+                if (actualAmount > 0) {
+                    const refund = getSellReturn(building, actualAmount);
+                    gameState.skis += refund;
+                    building.count -= actualAmount;
+                    calculatePPS();
+                    renderShop();
+                    updateUI();
+                }
+            }
+        }
+
+        function buyUpgrade(index) {
+            const upgrade = upgrades[index];
+            if (gameState.skis >= upgrade.cost && !upgrade.owned) {
+                gameState.skis -= upgrade.cost;
+                upgrade.owned = true;
+                calculateClickPower();
+                calculatePPS(); // Au cas où c'est une amélioration de bâtiment/globale
+                renderUpgrades();
+                updateUI();
+            }
+        }
+
+        /* --- AFFICHAGE ET RENDU --- */
+        function updateUI() {
+            scoreDisplay.innerText = formatNumber(gameState.skis);
+            
+            // Bâtiments
+            const allShopButtons = document.querySelectorAll('.building-btn');
+            allShopButtons.forEach((btn, index) => {
+                if (isBuyMode) {
+                    const cost = parseFloat(btn.dataset.cost);
+                    if (gameState.skis >= cost) {
+                        btn.disabled = false;
+                        btn.classList.remove('opacity-50', 'grayscale');
+                    } else {
+                        btn.disabled = true;
+                        btn.classList.add('opacity-50', 'grayscale');
+                    }
+                } else {
+                    const b = buildings[index];
+                    if (b.count > 0) {
+                        btn.disabled = false;
+                        btn.classList.remove('opacity-50', 'grayscale');
+                    } else {
+                        btn.disabled = true;
+                        btn.classList.add('opacity-50', 'grayscale');
+                    }
+                }
+            });
+
+            // Améliorations
+            const allUpgradeButtons = document.querySelectorAll('.upgrade-btn');
+            allUpgradeButtons.forEach(btn => {
+                const cost = parseFloat(btn.dataset.cost);
+                if (gameState.skis >= cost) {
+                    btn.disabled = false;
+                    btn.classList.remove('opacity-50', 'grayscale');
+                } else {
+                    btn.disabled = true;
+                    btn.classList.add('opacity-50', 'grayscale');
+                }
+            });
+        }
+
+        function renderShop() {
+            shopContainer.innerHTML = '';
+            
+            // Calcul du multiplicateur global pour l'affichage précis
+            let globalMult = 1;
+            upgrades.forEach(u => {
+                if (u.owned && u.type === 'global') globalMult *= u.mult;
+            });
+
+            buildings.forEach((b, index) => {
+                let displayCost, priceColor, actionIcon, canAfford, baseBg;
+                const actualAmount = Math.min(buyMultiplier, b.count);
+
+                // Calcul du multiplicateur spécifique à ce bâtiment
+                let buildingMult = 1;
+                upgrades.forEach(u => {
+                    if (u.owned && u.type === 'building' && u.bId === b.id) {
+                        buildingMult *= u.mult;
+                    }
+                });
+                
+                // Production par seconde pour 1 bâtiment et pour le total possédé
+                const currentPPS = b.pps * buildingMult * globalMult;
+                const totalPPS = currentPPS * b.count;
+
+                if (isBuyMode) {
+                    displayCost = getCumulativeCost(b, buyMultiplier);
+                    canAfford = gameState.skis >= displayCost;
+                    priceColor = canAfford ? 'text-green-600' : 'text-red-500';
+                    actionIcon = "⛷️";
+                    baseBg = canAfford ? 'bg-white border-blue-300 hover:border-blue-500' : 'bg-slate-100 border-slate-200';
+                } else {
+                    displayCost = getSellReturn(b, actualAmount);
+                    canAfford = b.count > 0;
+                    priceColor = canAfford ? 'text-yellow-600' : 'text-slate-400';
+                    actionIcon = "💰 +";
+                    baseBg = canAfford ? 'bg-red-50 border-red-300 hover:border-red-500' : 'bg-slate-100 border-slate-200';
+                }
+
+                const btn = document.createElement('button');
+                btn.className = `building-btn w-full flex items-center justify-between p-3 rounded-xl border-2 transition-all duration-200 text-left hover:shadow-md ${baseBg}`;
+                btn.dataset.cost = displayCost;
+                btn.onclick = () => interactBuilding(index);
+
+                btn.innerHTML = `
+                    <div class="flex items-center gap-3">
+                        <div class="text-3xl bg-blue-100 w-12 h-12 shrink-0 rounded-lg flex items-center justify-center shadow-inner">${b.icon}</div>
+                        <div>
+                            <div class="font-bold text-slate-800 text-lg">${b.name} <span class="text-sm font-normal text-slate-500">(x${isBuyMode ? buyMultiplier : actualAmount})</span></div>
+                            <div class="text-xs text-slate-500">${b.desc}</div>
+                            <div class="text-[11px] text-blue-700 font-bold mb-1 mt-0.5 bg-blue-100/50 inline-block px-1.5 py-0.5 rounded border border-blue-200">
+                                Produit ${formatNumber(currentPPS)}/s ${b.count > 0 ? `<span class="text-blue-400/80 mx-1">|</span> Total: ${formatNumber(totalPPS)}/s` : ''}
+                            </div>
+                            <div class="text-sm font-semibold ${priceColor} flex items-center gap-1 mt-0.5">
+                                <span>${actionIcon}</span> ${formatNumber(displayCost)} skis
+                            </div>
+                        </div>
+                    </div>
+                    <div class="text-2xl font-title ${isBuyMode ? 'text-blue-300' : 'text-red-300'} w-10 text-right pr-2">
+                        ${b.count}
+                    </div>
+                `;
+                shopContainer.appendChild(btn);
+            });
+        }
+
+        function renderUpgrades() {
+            upgradesContainer.innerHTML = '';
+            let displayed = 0;
+            
+            upgrades.forEach((u, index) => {
+                if (u.owned || !u.unlocked) return;
+                displayed++;
+
+                const btn = document.createElement('button');
+                btn.className = `upgrade-btn relative flex items-center justify-center w-12 h-12 rounded-lg border-2 transition-all duration-200 group
+                               ${gameState.skis >= u.cost ? 'bg-yellow-50 border-yellow-400 hover:bg-yellow-200' : 'bg-slate-100 border-slate-300'}`;
+                btn.dataset.cost = u.cost;
+                btn.onclick = () => buyUpgrade(index);
+
+                btn.innerHTML = `
+                    <div class="text-2xl">${u.icon}</div>
+                    <!-- Infobulle façon Cookie Clicker -->
+                    <div class="absolute bottom-full left-1/2 transform -translate-x-1/2 mb-2 w-48 p-3 bg-slate-800 text-white text-xs rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all z-20 pointer-events-none shadow-xl border border-slate-600 text-center">
+                        <div class="font-bold text-sm text-yellow-300 mb-1">${u.name}</div>
+                        <div class="mb-2 italic text-slate-300">${u.desc}</div>
+                        <div class="font-semibold ${gameState.skis >= u.cost ? 'text-green-400' : 'text-red-400'} border-t border-slate-600 pt-1">
+                            ⛷️ ${formatNumber(u.cost)} skis
+                        </div>
+                    </div>
+                `;
+                upgradesContainer.appendChild(btn);
+            });
+
+            if (displayed === 0) {
+                upgradesContainer.innerHTML = '<div class="w-full text-center text-slate-400 text-sm italic py-2">Aucune amélioration disponible pour le moment.</div>';
+            }
+        }
+
+        /* --- BOUCLE DE JEU --- */
+        let lastTime = performance.now();
+        let badgeCheckTimer = 0;
+        
+        function gameLoop(currentTime) {
+            const deltaTime = currentTime - lastTime;
+            lastTime = currentTime;
+
+            // --- Gestion des Buffs et Timer Doré ---
+            if (gameState.activeBuff) {
+                gameState.buffTimeLeft -= deltaTime / 1000;
+                buffTimer.innerText = Math.ceil(gameState.buffTimeLeft);
+                if (gameState.buffTimeLeft <= 0) {
+                    gameState.activeBuff = null;
+                    gameState.buffClickMultiplier = 1;
+                    gameState.buffPPSMultiplier = 1;
+                    buffDisplay.classList.add('hidden');
+                }
+            }
+
+            if (!goldenSkiActive) {
+                goldenSkiTimer -= deltaTime / 1000;
+                if (goldenSkiTimer <= 0) {
+                    spawnGoldenSki();
+                }
+            }
+            // ----------------------------------------
+
+            // Ajout des skis par seconde basé sur le temps écoulé (en millisecondes)
+            if (gameState.skisPerSecond > 0) {
+                const actualPPS = gameState.skisPerSecond * gameState.buffPPSMultiplier;
+                const skisToAdd = actualPPS * (deltaTime / 1000);
+                gameState.skis += skisToAdd;
+                gameState.totalSkis += skisToAdd;
+            }
+
+            // Vérification des badges toutes les ~1 secondes pour ne pas ralentir le jeu
+            badgeCheckTimer += deltaTime;
+            if(badgeCheckTimer > 1000) {
+                checkBadges();
+                checkUpgrades(); // Vérifie aussi les améliorations
+                badgeCheckTimer = 0;
+            }
+
+            // Sauvegarde automatique toutes les 5 secondes (silencieuse)
+            if (Date.now() - gameState.lastSave > 5000) {
+                saveGame(true);
+            }
+
+            // Mise à jour de l'affichage limitée à 10 images par seconde pour l'interface lourde, 
+            // mais le score visuel peut être fluide.
+            scoreDisplay.innerText = formatNumber(Math.floor(gameState.skis));
+            updateUI();
+
+            requestAnimationFrame(gameLoop);
+        }
+
+        /* --- SAUVEGARDE ET CHARGEMENT --- */
+        function saveGame(silent = false) {
+            gameState.lastSave = Date.now();
+            const saveData = {
+                state: gameState,
+                buildings: buildings.map(b => b.count),
+                upgrades: upgrades.map(u => ({ owned: u.owned, unlocked: u.unlocked })),
+                badges: badges.map(b => ({ earned: b.earned, progress: b.progress || 0 }))
+            };
+            localStorage.setItem('skiClickerSave', JSON.stringify(saveData));
+            
+            // Notification visuelle (seulement si ce n'est pas une sauvegarde silencieuse)
+            if (!silent) {
+                saveNotification.classList.remove('opacity-0');
+                setTimeout(() => {
+                    saveNotification.classList.add('opacity-0');
+                }, 2000);
+            }
+        }
+
+        function loadGame() {
+            const savedData = localStorage.getItem('skiClickerSave');
+            if (savedData) {
+                try {
+                    const parsed = JSON.parse(savedData);
+                    Object.assign(gameState, parsed.state);
+                    
+                    // Réinitialiser les buffs actifs au chargement pour éviter les abus de sauvegarde
+                    gameState.activeBuff = null;
+                    gameState.buffTimeLeft = 0;
+                    gameState.buffClickMultiplier = 1;
+                    gameState.buffPPSMultiplier = 1;
+                    
+                    if (parsed.buildings) {
+                        parsed.buildings.forEach((count, i) => {
+                            if(buildings[i]) buildings[i].count = count;
+                        });
+                    }
+                    if (parsed.upgrades) {
+                        parsed.upgrades.forEach((uData, i) => {
+                            if(upgrades[i]) {
+                                // Rétrocompatibilité avec l'ancienne sauvegarde (qui était juste des booleans)
+                                if (typeof uData === 'boolean') {
+                                    upgrades[i].owned = uData;
+                                    if(uData) upgrades[i].unlocked = true;
+                                } else {
+                                    upgrades[i].owned = uData.owned;
+                                    upgrades[i].unlocked = uData.unlocked;
+                                }
+                            }
+                        });
+                    }
+                    if (parsed.badges) {
+                        parsed.badges.forEach((bdgData, i) => {
+                            if(badges[i]) {
+                                badges[i].earned = bdgData.earned;
+                                badges[i].progress = bdgData.progress || 0;
+                            }
+                        });
+                    }
+                    
+                    // Calcul rétroactif hors-ligne (limité à 24h)
+                    const timeOffline = (Date.now() - gameState.lastSave) / 1000;
+                    if (timeOffline > 60) {
+                        calculatePPS();
+                        const cappedTime = Math.min(timeOffline, 86400); // Max 24h
+                        const offlineGains = cappedTime * gameState.skisPerSecond;
+                        if (offlineGains > 0) {
+                            gameState.skis += offlineGains;
+                            gameState.totalSkis += offlineGains;
+                            setTimeout(() => {
+                                // Petit message personnalisé via le dom sans alert()
+                                const div = document.createElement('div');
+                                div.className = "fixed top-4 left-1/2 transform -translate-x-1/2 bg-blue-100 border-2 border-blue-400 text-blue-800 px-6 py-4 rounded-xl shadow-2xl z-50 flex flex-col items-center font-bold text-center";
+                                div.innerHTML = `
+                                    <span class="text-2xl mb-2">❄️ Bon retour ! ❄️</span>
+                                    <span>Pendant votre absence, vos équipes ont récolté :</span>
+                                    <span class="text-3xl text-blue-600 my-2">${formatNumber(offlineGains)} skis</span>
+                                    <button class="mt-2 bg-blue-600 text-white px-4 py-1 rounded-lg hover:bg-blue-700" onclick="this.parentElement.remove()">Génial !</button>
+                                `;
+                                document.body.appendChild(div);
+                            }, 500);
+                        }
+                    }
+                } catch (e) {
+                    console.error("Erreur de chargement", e);
+                }
+            }
+        }
+
+        /* --- EFFET NEIGE CSS/JS --- */
+        function createSnow() {
+            const container = document.getElementById('snow-container');
+            const flakeCount = 30; // Pas trop pour ne pas ralentir le jeu
+            
+            for (let i = 0; i < flakeCount; i++) {
+                const flake = document.createElement('div');
+                flake.className = 'snowflake';
+                flake.innerHTML = '❄';
+                
+                // Position aléatoire, taille aléatoire, durée aléatoire
+                flake.style.left = `${Math.random() * 100}vw`;
+                flake.style.opacity = Math.random() * 0.5 + 0.3;
+                flake.style.fontSize = `${Math.random() * 10 + 10}px`;
+                flake.style.animationDuration = `${Math.random() * 10 + 5}s`;
+                flake.style.animationDelay = `${Math.random() * 5}s`;
+                
+                container.appendChild(flake);
+            }
+        }
+
+        /* --- INITIALISATION --- */
+        window.onload = () => {
+            loadGame();
+            checkUpgrades(); // Vérification initiale des améliorations au chargement
+            calculatePPS();
+            calculateClickPower();
+            renderShop();
+            renderUpgrades();
+            renderBadges();
+            updateUI();
+            createSnow();
+            
+            // Démarrage de la boucle principale
+            requestAnimationFrame(gameLoop);
+        };
+
+        // Sauvegarde immédiate quand on ferme l'onglet ou qu'on quitte la page
+        window.addEventListener('beforeunload', () => saveGame(true));
+        
+        // Sauvegarde immédiate quand on change d'onglet (très utile sur téléphone)
+        document.addEventListener('visibilitychange', () => {
+            if (document.visibilityState === 'hidden') saveGame(true);
+        });
+
+        // Empêcher le menu contextuel sur le ski (clic droit)
+        mainSki.addEventListener('contextmenu', e => e.preventDefault());
+
+    </script>
+</body>
+</html>
